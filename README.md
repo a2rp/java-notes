@@ -125,6 +125,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [053 - Store Groups of Values in Arrays](chapters/053-store-groups-of-values-in-arrays.md)
 
+- [054 - Process Array Elements with Loops](chapters/054-process-array-elements-with-loops.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
