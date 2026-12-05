@@ -253,6 +253,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [133 - Throw and Declare Java Exceptions](chapters/133-throw-and-declare-java-exceptions.md)
 
+- [134 - Implement equals, hashCode, and toString](chapters/134-implement-equals-hashcode-and-tostring.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
