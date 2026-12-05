@@ -73,6 +73,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [030 - Join Text with String Concatenation](chapters/030-join-text-with-string-concatenation.md)
 
+- [031 - Combine Strings and Numbers Safely](chapters/031-combine-strings-and-numbers-safely.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
