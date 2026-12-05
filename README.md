@@ -151,6 +151,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [081 - Create One-Off Behavior with Anonymous Classes](chapters/081-create-one-off-behavior-with-anonymous-classes.md)
 
+- [082 - Visualize Classes and Object Relationships](chapters/082-visualize-classes-and-object-relationships.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
