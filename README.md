@@ -109,6 +109,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [060 - Return Results from Methods](chapters/060-return-results-from-methods.md)
 
+- [061 - Overload Methods for Different Inputs](chapters/061-overload-methods-for-different-inputs.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
