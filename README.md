@@ -183,6 +183,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [102 - Read Bytes with FileInputStream](chapters/102-read-bytes-with-fileinputstream.md)
 
+- [103 - Write Bytes with FileOutputStream](chapters/103-write-bytes-with-fileoutputstream.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
