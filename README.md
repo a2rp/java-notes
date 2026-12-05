@@ -117,6 +117,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [066 - Store Object State in Fields](chapters/066-store-object-state-in-fields.md)
 
+- [067 - Add Behavior with Class Methods](chapters/067-add-behavior-with-class-methods.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
