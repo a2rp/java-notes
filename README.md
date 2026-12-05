@@ -143,6 +143,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [077 - Access Parent Behavior with super](chapters/077-access-parent-behavior-with-super.md)
 
+- [078 - Group Related Types with Nested Classes](chapters/078-group-related-types-with-nested-classes.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
