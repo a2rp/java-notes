@@ -233,6 +233,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [125 - Match Text with Java Regular Expressions](chapters/125-match-text-with-java-regex.md)
 
+- [126 - Run Work with Java Threads](chapters/126-run-work-with-java-threads.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
