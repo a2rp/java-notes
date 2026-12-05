@@ -165,6 +165,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [094 - Test Programs with Cases](chapters/094-test-programs-with-cases.md)
 
+- [095 - Plan Small Java Projects](chapters/095-plan-small-java-projects.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
