@@ -151,6 +151,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [087 - Find and Understand Java Errors](chapters/087-find-and-understand-java-errors.md)
 
+- [088 - Debug Programs Systematically](chapters/088-debug-programs-systematically.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
