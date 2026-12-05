@@ -111,6 +111,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [047 - Repeat Real-Life Tasks with while](chapters/047-repeat-real-life-tasks-with-while.md)
 
+- [048 - Repeat a Known Number of Times with for](chapters/048-repeat-a-known-number-of-times-with-for.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
