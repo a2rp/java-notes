@@ -241,6 +241,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [129 - Sort Objects with Advanced Comparators](chapters/129-sort-objects-with-advanced-comparators.md)
 
+### Section 19 - Practical Java recipes and reference
+
+- [130 - Solve Common Java How-to Tasks](chapters/130-solve-common-java-how-to-tasks.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
