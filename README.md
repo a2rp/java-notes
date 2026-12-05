@@ -63,6 +63,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [026 - Compare Values Correctly](chapters/026-compare-values-correctly.md)
 
+- [027 - Combine Conditions with Logical Operators](chapters/027-combine-conditions-with-logical-operators.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
