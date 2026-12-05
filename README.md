@@ -209,6 +209,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [114 - Keep Values Sorted with TreeSet](chapters/114-keep-values-sorted-with-treeset.md)
 
+- [115 - Preserve Insertion Order with LinkedHashSet](chapters/115-preserve-insertion-order-with-linkedhashset.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
