@@ -107,6 +107,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [059 - Pass Information with Method Parameters](chapters/059-pass-information-with-method-parameters.md)
 
+- [060 - Return Results from Methods](chapters/060-return-results-from-methods.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
