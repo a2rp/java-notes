@@ -71,6 +71,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [029 - Build and Inspect Java Strings](chapters/029-build-and-inspect-java-strings.md)
 
+- [030 - Join Text with String Concatenation](chapters/030-join-text-with-string-concatenation.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
