@@ -265,6 +265,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [138 - Test Java Code with JUnit](chapters/138-test-java-code-with-junit.md)
 
+- [139 - Build Java Projects with Maven](chapters/139-build-java-projects-with-maven.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
