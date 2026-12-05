@@ -259,6 +259,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [136 - Understand Big O and Basic Search](chapters/136-understand-big-o-and-basic-search.md)
 
+### Section 21 - Java streams, testing, builds, and modern syntax
+
+- [137 - Process Collections with Java Streams](chapters/137-process-collections-with-java-streams.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
