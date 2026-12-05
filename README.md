@@ -205,6 +205,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [112 - Use Sets for Unique Values](chapters/112-use-sets-for-unique-values.md)
 
+- [113 - Store Unique Values with HashSet](chapters/113-store-unique-values-with-hashset.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
