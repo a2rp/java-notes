@@ -155,6 +155,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [089 - Handle Exceptions with try-catch](chapters/089-handle-errors-with-try-catch.md)
 
+- [090 - Handle Different Exceptions](chapters/090-handle-different-exceptions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
