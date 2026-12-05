@@ -159,6 +159,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [091 - Close Resources with try-with-resources](chapters/091-close-resources-with-try-with-resources.md)
 
+- [092 - Solve Programming Problems Step by Step](chapters/092-solve-programming-problems-step-by-step.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
