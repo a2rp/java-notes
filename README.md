@@ -257,6 +257,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [135 - Work with Java Queues and Priority Queues](chapters/135-work-with-java-queues-and-priority-queues.md)
 
+- [136 - Understand Big O and Basic Search](chapters/136-understand-big-o-and-basic-search.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
