@@ -111,6 +111,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [061 - Overload Methods for Different Inputs](chapters/061-overload-methods-for-different-inputs.md)
 
+- [062 - Understand Variable Scope](chapters/062-understand-variable-scope.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
