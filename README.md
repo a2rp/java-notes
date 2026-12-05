@@ -281,6 +281,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [145 - Log and Document Java Programs](chapters/145-log-and-document-java-programs.md)
 
+- [146 - Organize Java Code with Modules](chapters/146-organize-java-code-with-modules.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
