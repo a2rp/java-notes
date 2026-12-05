@@ -197,6 +197,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [108 - Work with Java Lists](chapters/108-work-with-java-lists.md)
 
+- [109 - Manage Dynamic Lists with ArrayList](chapters/109-manage-dynamic-lists-with-arraylist.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
