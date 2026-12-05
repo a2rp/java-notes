@@ -89,6 +89,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [037 - Choose Actions with if](chapters/037-choose-actions-with-if.md)
 
+- [038 - Provide an Alternative with else](chapters/038-provide-an-alternative-with-else.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
