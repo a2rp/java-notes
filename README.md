@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-063 build from Java foundations and variables through data types, operators, strings, decisions, loops, arrays, methods, and scope.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-063 build from Java foundations through data types, expressions, decisions, loops, arrays, methods, scope, and recursion.
 
 ## How to use these notes
 
@@ -112,6 +112,8 @@ The examples begin with small console programs. Java setup and language details 
 - [061 - Overload Methods for Different Inputs](chapters/061-overload-methods-for-different-inputs.md)
 
 - [062 - Understand Variable Scope](chapters/062-understand-variable-scope.md)
+
+- [063 - Solve Problems with Recursion](chapters/063-solve-problems-with-recursion.md)
 
 ## Repository contents
 
