@@ -91,6 +91,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [038 - Provide an Alternative with else](chapters/038-provide-an-alternative-with-else.md)
 
+- [039 - Handle Multiple Cases with else if](chapters/039-handle-multiple-cases-with-else-if.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
