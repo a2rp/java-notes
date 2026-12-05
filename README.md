@@ -149,6 +149,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [080 - Define Capabilities with Interfaces](chapters/080-define-capabilities-with-interfaces.md)
 
+- [081 - Create One-Off Behavior with Anonymous Classes](chapters/081-create-one-off-behavior-with-anonymous-classes.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
