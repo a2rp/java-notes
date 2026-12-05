@@ -153,6 +153,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [088 - Debug Programs Systematically](chapters/088-debug-programs-systematically.md)
 
+- [089 - Handle Exceptions with try-catch](chapters/089-handle-errors-with-try-catch.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
