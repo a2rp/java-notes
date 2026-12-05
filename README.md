@@ -23,6 +23,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [005 - Follow Statements and Code Blocks](chapters/005-follow-statements-and-code-blocks.md)
 
+- [006 - Display Text and Values](chapters/006-display-text-and-values.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
