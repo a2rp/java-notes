@@ -112,57 +112,39 @@ The examples begin with small console programs. Java setup and language details 
 ### Section 11 - Object-oriented programming
 
 - [064 - Think in Objects and Responsibilities](chapters/064-think-in-objects-and-responsibilities.md)
-
 - [065 - Create Classes and Objects](chapters/065-create-classes-and-objects.md)
-
 - [066 - Store Object State in Fields](chapters/066-store-object-state-in-fields.md)
-
 - [067 - Add Behavior with Class Methods](chapters/067-add-behavior-with-class-methods.md)
-
 - [068 - Practice Designing a Class](chapters/068-practice-designing-a-class.md)
-
 - [069 - Initialize Objects with Constructors](chapters/069-initialize-objects-with-constructors.md)
-
 - [070 - Refer to the Current Object with this](chapters/070-refer-to-the-current-object-with-this.md)
 
 ### Section 12 - Access, reuse, and polymorphism
 
 - [071 - Control Access with Access Modifiers](chapters/071-control-access-with-access-modifiers.md)
-
 - [072 - Use Non-Access Modifiers](chapters/072-use-non-access-modifiers.md)
-
 - [073 - Protect Object State with Encapsulation](chapters/073-protect-object-state-with-encapsulation.md)
-
 - [074 - Organize Classes with Packages](chapters/074-organize-classes-with-packages.md)
 
 ### Section 13 - Inheritance and abstraction
 
 - [075 - Share Common Behavior with Inheritance](chapters/075-share-common-behavior-with-inheritance.md)
-
 - [076 - Customize Behavior with Polymorphism](chapters/076-customize-behavior-with-polymorphism.md)
-
 - [077 - Access Parent Behavior with super](chapters/077-access-parent-behavior-with-super.md)
-
 - [078 - Group Related Types with Nested Classes](chapters/078-group-related-types-with-nested-classes.md)
-
 - [079 - Share a Contract with Abstract Classes](chapters/079-share-a-contract-with-abstract-classes.md)
-
 - [080 - Define Capabilities with Interfaces](chapters/080-define-capabilities-with-interfaces.md)
-
 - [081 - Create One-Off Behavior with Anonymous Classes](chapters/081-create-one-off-behavior-with-anonymous-classes.md)
-
 - [082 - Visualize Classes and Object Relationships](chapters/082-visualize-classes-and-object-relationships.md)
 
 ### Section 14 - Enums and useful Java APIs
 
 - [083 - Use Enums for Fixed Choices](chapters/083-use-enums-for-fixed-choices.md)
 
-### Section 15 - Enums and practical APIs
+
 
 - [084 - Add Data to Enum Constants](chapters/084-add-data-to-enum-constants.md)
-
 - [085 - Read Console Input with Scanner](chapters/085-read-console-input-with-scanner.md)
-
 - [086 - Work with Java Dates and Times](chapters/086-work-with-java-dates-and-times.md)
 
 ## Repository contents
