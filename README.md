@@ -33,102 +33,70 @@ The examples begin with small console programs. Java setup and language details 
 - [013 - Keep Values from Being Reassigned with final](chapters/013-keep-values-from-being-reassigned-with-final.md)
 - [014 - Use Variables in Practical Calculations](chapters/014-use-variables-in-practical-calculations.md)
 
+### Section 3 - Java data types
+
 - [015 - Choose the Right Java Data Type](chapters/015-choose-java-data-types.md)
 
-### Section 3 - Data types and operators
+
 
 - [016 - Store Whole and Decimal Numbers](chapters/016-store-whole-and-decimal-numbers.md)
-
 - [017 - Represent True and False with Booleans](chapters/017-represent-true-and-false-with-booleans.md)
-
 - [018 - Store Characters with char](chapters/018-store-characters-with-char.md)
 
-### Section 4 - Values, strings, and decisions
+### Section 4 - Type inference and conversion
 
 - [019 - Choose Types for Real Values](chapters/019-choose-types-for-real-values.md)
-
 - [020 - Understand Reference Types](chapters/020-understand-reference-types.md)
-
 - [021 - Infer Local Variable Types with var](chapters/021-infer-local-variable-types-with-var.md)
-
 - [022 - Convert Values with Type Casting](chapters/022-convert-values-with-type-casting.md)
 
-### Section 5 - Expressions and operators
+### Section 5 - Operators and expressions
 
 - [023 - Use Java Operators in Expressions](chapters/023-use-java-operators-in-expressions.md)
-
 - [024 - Calculate with Arithmetic Operators](chapters/024-calculate-with-arithmetic-operators.md)
-
 - [025 - Update Values with Assignment Operators](chapters/025-update-values-with-assignment-operators.md)
-
 - [026 - Compare Values Correctly](chapters/026-compare-values-correctly.md)
-
 - [027 - Combine Conditions with Logical Operators](chapters/027-combine-conditions-with-logical-operators.md)
-
 - [028 - Understand Operator Precedence](chapters/028-understand-operator-precedence.md)
 
-### Section 6 - Text, math, and boolean logic
+### Section 6 - Strings, text building, and math
 
 - [029 - Build and Inspect Java Strings](chapters/029-build-and-inspect-java-strings.md)
-
 - [030 - Join Text with String Concatenation](chapters/030-join-text-with-string-concatenation.md)
-
 - [031 - Combine Strings and Numbers Safely](chapters/031-combine-strings-and-numbers-safely.md)
-
 - [032 - Write Special Characters in Strings](chapters/032-write-special-characters-in-strings.md)
-
 - [033 - Build Text with StringBuilder](chapters/033-build-text-with-stringbuilder.md)
-
 - [034 - Solve Number Problems with Math](chapters/034-solve-number-problems-with-math.md)
-
 - [035 - Represent Truth with Booleans](chapters/035-represent-truth-with-booleans.md)
-
 - [036 - Model Decisions with Boolean Values](chapters/036-model-decisions-with-boolean-values.md)
 
-### Section 7 - Conditions and decisions
+### Section 7 - Boolean logic and decisions
 
 - [037 - Choose Actions with if](chapters/037-choose-actions-with-if.md)
-
 - [038 - Provide an Alternative with else](chapters/038-provide-an-alternative-with-else.md)
-
 - [039 - Handle Multiple Cases with else if](chapters/039-handle-multiple-cases-with-else-if.md)
-
 - [040 - Choose Values with the Ternary Operator](chapters/040-choose-values-with-the-ternary-operator.md)
-
 - [041 - Organize Nested if Conditions](chapters/041-organize-nested-if-conditions.md)
-
 - [042 - Combine Conditions with Logical Tests](chapters/042-combine-conditions-with-logical-tests.md)
-
 - [043 - Make Real-Life Decisions with Conditions](chapters/043-make-real-life-decisions-with-conditions.md)
-
 - [044 - Choose a Case with switch](chapters/044-choose-a-case-with-switch.md)
 
-### Section 8 - Loops and arrays
+### Section 8 - Loops
 
 - [045 - Repeat Work with while](chapters/045-repeat-work-with-while.md)
-
 - [046 - Run a Loop at Least Once with do-while](chapters/046-run-a-loop-at-least-once-with-do-while.md)
-
 - [047 - Repeat Real-Life Tasks with while](chapters/047-repeat-real-life-tasks-with-while.md)
-
 - [048 - Repeat a Known Number of Times with for](chapters/048-repeat-a-known-number-of-times-with-for.md)
-
 - [049 - Build Patterns with Nested for Loops](chapters/049-build-patterns-with-nested-for-loops.md)
-
 - [050 - Visit Items with the Enhanced for Loop](chapters/050-visit-items-with-the-enhanced-for-loop.md)
-
 - [051 - Repeat Real-Life Tasks with for](chapters/051-repeat-real-life-tasks-with-for.md)
-
 - [052 - Control Loop Exits with break](chapters/052-control-loop-exits-with-break.md)
 
 ### Section 9 - Java arrays
 
 - [053 - Store Groups of Values in Arrays](chapters/053-store-groups-of-values-in-arrays.md)
-
 - [054 - Process Array Elements with Loops](chapters/054-process-array-elements-with-loops.md)
-
 - [055 - Use Arrays in Practical Programs](chapters/055-use-arrays-in-practical-programs.md)
-
 - [056 - Organize Grid Data in Two-Dimensional Arrays](chapters/056-organize-grid-data-in-two-dimensional-arrays.md)
 
 ## Repository contents
