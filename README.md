@@ -179,6 +179,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [100 - Delete Files Safely](chapters/100-delete-files-safely.md)
 
+- [101 - Understand Java I/O Streams](chapters/101-understand-java-io-streams.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
