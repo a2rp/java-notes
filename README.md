@@ -79,6 +79,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [033 - Build Text with StringBuilder](chapters/033-build-text-with-stringbuilder.md)
 
+- [034 - Solve Number Problems with Math](chapters/034-solve-number-problems-with-math.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
