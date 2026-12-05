@@ -223,6 +223,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [121 - Use Built-in Collection Algorithms](chapters/121-use-built-in-collection-algorithms.md)
 
+### Section 18 - Advanced Java tools
+
+- [122 - Use Java Wrapper Classes](chapters/122-use-java-wrapper-classes.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
