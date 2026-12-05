@@ -1,0 +1,21 @@
+# Java Notes
+
+A beginner-friendly course for learning Java with original explanations, practical examples, and solved exercises and coding challenges.
+
+## How to use these notes
+
+1. Start at Chapter 001 and continue in order.
+2. Type and run each example instead of only reading it.
+3. Try the review questions, exercises, and coding challenge before checking the solution.
+4. Change sample values and explain the result in your own words.
+
+The examples begin with small console programs. Java setup and language details can vary by operating system and JDK version, so use the instructions for the JDK you have installed.
+
+## Course map
+
+- [001 - Start the Java Learning Journey](chapters/001-start-the-java-learning-journey.md)
+
+## Repository contents
+
+- `chapters/` contains the numbered Java learning notes.
+- `LICENSE` contains the MIT License.
