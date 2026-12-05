@@ -109,6 +109,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [046 - Run a Loop at Least Once with do-while](chapters/046-run-a-loop-at-least-once-with-do-while.md)
 
+- [047 - Repeat Real-Life Tasks with while](chapters/047-repeat-real-life-tasks-with-while.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
