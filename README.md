@@ -53,6 +53,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [022 - Convert Values with Type Casting](chapters/022-convert-values-with-type-casting.md)
 
+### Section 5 - Expressions and operators
+
+- [023 - Use Java Operators in Expressions](chapters/023-use-java-operators-in-expressions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
