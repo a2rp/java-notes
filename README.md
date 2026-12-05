@@ -49,6 +49,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [020 - Understand Reference Types](chapters/020-understand-reference-types.md)
 
+- [021 - Infer Local Variable Types with var](chapters/021-infer-local-variable-types-with-var.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
