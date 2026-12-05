@@ -163,6 +163,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [093 - Design Clear Program Logic](chapters/093-design-clear-program-logic.md)
 
+- [094 - Test Programs with Cases](chapters/094-test-programs-with-cases.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
