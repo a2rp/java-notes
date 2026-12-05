@@ -207,6 +207,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [113 - Store Unique Values with HashSet](chapters/113-store-unique-values-with-hashset.md)
 
+- [114 - Keep Values Sorted with TreeSet](chapters/114-keep-values-sorted-with-treeset.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
