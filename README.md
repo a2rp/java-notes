@@ -33,6 +33,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [010 - Display Variables Clearly](chapters/010-display-variables-clearly.md)
 
+- [011 - Declare Related Variables](chapters/011-declare-related-variables.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
