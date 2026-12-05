@@ -167,6 +167,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [095 - Plan Small Java Projects](chapters/095-plan-small-java-projects.md)
 
+### Section 16 - Files and I/O
+
+- [096 - Work with Files Safely](chapters/096-work-with-files-safely.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
