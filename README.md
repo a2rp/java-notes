@@ -117,6 +117,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [050 - Visit Items with the Enhanced for Loop](chapters/050-visit-items-with-the-enhanced-for-loop.md)
 
+- [051 - Repeat Real-Life Tasks with for](chapters/051-repeat-real-life-tasks-with-for.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
