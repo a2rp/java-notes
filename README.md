@@ -239,6 +239,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [128 - Handle Optional Values Clearly](chapters/128-handle-optional-values-clearly.md)
 
+- [129 - Sort Objects with Advanced Comparators](chapters/129-sort-objects-with-advanced-comparators.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
