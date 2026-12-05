@@ -61,6 +61,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [025 - Update Values with Assignment Operators](chapters/025-update-values-with-assignment-operators.md)
 
+- [026 - Compare Values Correctly](chapters/026-compare-values-correctly.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
