@@ -35,6 +35,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [015 - Choose the Right Java Data Type](chapters/015-choose-java-data-types.md)
 
+### Section 3 - Data types and operators
+
+- [016 - Store Whole and Decimal Numbers](chapters/016-store-whole-and-decimal-numbers.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
