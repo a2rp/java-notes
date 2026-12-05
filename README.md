@@ -39,6 +39,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [016 - Store Whole and Decimal Numbers](chapters/016-store-whole-and-decimal-numbers.md)
 
+- [017 - Represent True and False with Booleans](chapters/017-represent-true-and-false-with-booleans.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
