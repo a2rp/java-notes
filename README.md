@@ -229,6 +229,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [123 - Write Reusable Code with Generics](chapters/123-write-reusable-code-with-generics.md)
 
+- [124 - Describe Code with Java Annotations](chapters/124-describe-code-with-java-annotations.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
