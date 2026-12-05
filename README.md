@@ -127,6 +127,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [054 - Process Array Elements with Loops](chapters/054-process-array-elements-with-loops.md)
 
+- [055 - Use Arrays in Practical Programs](chapters/055-use-arrays-in-practical-programs.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
