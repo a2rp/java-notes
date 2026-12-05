@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, and solved exercises and coding challenges.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. The first 14 chapters cover Java foundations and variables.
 
 ## How to use these notes
 
@@ -13,31 +13,25 @@ The examples begin with small console programs. Java setup and language details 
 
 ## Course map
 
+### Section 1 - Java foundations
+
 - [001 - Start the Java Learning Journey](chapters/001-start-the-java-learning-journey.md)
-
 - [002 - Understand Java and the JVM](chapters/002-understand-java-and-the-jvm.md)
-
 - [003 - Install Java and Run Your First Program](chapters/003-install-java-and-run-your-first-program.md)
-
 - [004 - Read the Shape of a Java Program](chapters/004-read-the-shape-of-a-java-program.md)
-
 - [005 - Follow Statements and Code Blocks](chapters/005-follow-statements-and-code-blocks.md)
-
 - [006 - Display Text and Values](chapters/006-display-text-and-values.md)
-
 - [007 - Print and Calculate Numbers](chapters/007-print-and-calculate-numbers.md)
-
 - [008 - Add Useful Comments](chapters/008-add-useful-comments.md)
 
+### Section 2 - Java variables
+
 - [009 - Store Data in Variables](chapters/009-store-data-in-variables.md)
-
 - [010 - Display Variables Clearly](chapters/010-display-variables-clearly.md)
-
 - [011 - Declare Related Variables](chapters/011-declare-related-variables.md)
-
 - [012 - Choose Valid Variable Names](chapters/012-choose-valid-variable-names.md)
-
 - [013 - Keep Values from Being Reassigned with final](chapters/013-keep-values-from-being-reassigned-with-final.md)
+- [014 - Use Variables in Practical Calculations](chapters/014-use-variables-in-practical-calculations.md)
 
 ## Repository contents
 
