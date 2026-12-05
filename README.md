@@ -181,6 +181,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [101 - Understand Java I/O Streams](chapters/101-understand-java-io-streams.md)
 
+- [102 - Read Bytes with FileInputStream](chapters/102-read-bytes-with-fileinputstream.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
