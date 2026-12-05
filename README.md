@@ -15,6 +15,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [001 - Start the Java Learning Journey](chapters/001-start-the-java-learning-journey.md)
 
+- [002 - Understand Java and the JVM](chapters/002-understand-java-and-the-jvm.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
