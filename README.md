@@ -193,6 +193,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [106 - Choose Data Structures for the Job](chapters/106-choose-data-structures-for-the-job.md)
 
+- [107 - Understand the Java Collections Framework](chapters/107-understand-the-java-collections-framework.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
