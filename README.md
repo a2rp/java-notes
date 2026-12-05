@@ -219,6 +219,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [119 - Preserve Map Insertion Order with LinkedHashMap](chapters/119-preserve-map-insertion-order-with-linkedhashmap.md)
 
+- [120 - Iterate Collections Safely](chapters/120-iterate-collections-safely.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
