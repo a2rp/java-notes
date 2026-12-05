@@ -103,6 +103,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [044 - Choose a Case with switch](chapters/044-choose-a-case-with-switch.md)
 
+### Section 8 - Loops and arrays
+
+- [045 - Repeat Work with while](chapters/045-repeat-work-with-while.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
