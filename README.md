@@ -21,6 +21,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [004 - Read the Shape of a Java Program](chapters/004-read-the-shape-of-a-java-program.md)
 
+- [005 - Follow Statements and Code Blocks](chapters/005-follow-statements-and-code-blocks.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
