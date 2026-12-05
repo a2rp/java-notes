@@ -95,6 +95,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [040 - Choose Values with the Ternary Operator](chapters/040-choose-values-with-the-ternary-operator.md)
 
+- [041 - Organize Nested if Conditions](chapters/041-organize-nested-if-conditions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
