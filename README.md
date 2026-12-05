@@ -125,6 +125,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [070 - Refer to the Current Object with this](chapters/070-refer-to-the-current-object-with-this.md)
 
+### Section 12 - Access, reuse, and polymorphism
+
+- [071 - Control Access with Access Modifiers](chapters/071-control-access-with-access-modifiers.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
