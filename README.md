@@ -211,6 +211,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [115 - Preserve Insertion Order with LinkedHashSet](chapters/115-preserve-insertion-order-with-linkedhashset.md)
 
+- [116 - Map Keys to Values in Java](chapters/116-map-keys-to-values-in-java.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
