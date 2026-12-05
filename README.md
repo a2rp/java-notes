@@ -157,6 +157,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [090 - Handle Different Exceptions](chapters/090-handle-different-exceptions.md)
 
+- [091 - Close Resources with try-with-resources](chapters/091-close-resources-with-try-with-resources.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
