@@ -131,6 +131,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [072 - Use Non-Access Modifiers](chapters/072-use-non-access-modifiers.md)
 
+- [073 - Protect Object State with Encapsulation](chapters/073-protect-object-state-with-encapsulation.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
