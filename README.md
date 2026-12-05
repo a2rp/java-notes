@@ -129,6 +129,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [071 - Control Access with Access Modifiers](chapters/071-control-access-with-access-modifiers.md)
 
+- [072 - Use Non-Access Modifiers](chapters/072-use-non-access-modifiers.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
