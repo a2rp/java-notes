@@ -231,6 +231,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [124 - Describe Code with Java Annotations](chapters/124-describe-code-with-java-annotations.md)
 
+- [125 - Match Text with Java Regular Expressions](chapters/125-match-text-with-java-regex.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
