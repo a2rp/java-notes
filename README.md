@@ -161,6 +161,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [092 - Solve Programming Problems Step by Step](chapters/092-solve-programming-problems-step-by-step.md)
 
+- [093 - Design Clear Program Logic](chapters/093-design-clear-program-logic.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
