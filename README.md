@@ -102,17 +102,11 @@ The examples begin with small console programs. Java setup and language details 
 ### Section 10 - Methods and scope
 
 - [057 - Organize Programs with Methods](chapters/057-organize-programs-with-methods.md)
-
 - [058 - Solve Tasks by Planning Methods](chapters/058-solve-tasks-by-planning-methods.md)
-
 - [059 - Pass Information with Method Parameters](chapters/059-pass-information-with-method-parameters.md)
-
 - [060 - Return Results from Methods](chapters/060-return-results-from-methods.md)
-
 - [061 - Overload Methods for Different Inputs](chapters/061-overload-methods-for-different-inputs.md)
-
 - [062 - Understand Variable Scope](chapters/062-understand-variable-scope.md)
-
 - [063 - Solve Problems with Recursion](chapters/063-solve-problems-with-recursion.md)
 
 ## Repository contents
