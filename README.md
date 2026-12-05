@@ -65,6 +65,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [027 - Combine Conditions with Logical Operators](chapters/027-combine-conditions-with-logical-operators.md)
 
+- [028 - Understand Operator Precedence](chapters/028-understand-operator-precedence.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
