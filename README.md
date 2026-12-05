@@ -195,6 +195,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [107 - Understand the Java Collections Framework](chapters/107-understand-the-java-collections-framework.md)
 
+- [108 - Work with Java Lists](chapters/108-work-with-java-lists.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
