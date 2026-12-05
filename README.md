@@ -157,6 +157,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [083 - Use Enums for Fixed Choices](chapters/083-use-enums-for-fixed-choices.md)
 
+### Section 15 - Enums and practical APIs
+
+- [084 - Add Data to Enum Constants](chapters/084-add-data-to-enum-constants.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
