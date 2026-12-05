@@ -25,6 +25,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [006 - Display Text and Values](chapters/006-display-text-and-values.md)
 
+- [007 - Print and Calculate Numbers](chapters/007-print-and-calculate-numbers.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
