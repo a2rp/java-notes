@@ -67,6 +67,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [028 - Understand Operator Precedence](chapters/028-understand-operator-precedence.md)
 
+### Section 6 - Text, math, and boolean logic
+
+- [029 - Build and Inspect Java Strings](chapters/029-build-and-inspect-java-strings.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
