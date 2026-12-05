@@ -203,6 +203,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [111 - Sort Lists with Comparators](chapters/111-sort-lists-with-comparators.md)
 
+- [112 - Use Sets for Unique Values](chapters/112-use-sets-for-unique-values.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
