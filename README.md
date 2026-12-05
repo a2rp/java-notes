@@ -19,6 +19,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [003 - Install Java and Run Your First Program](chapters/003-install-java-and-run-your-first-program.md)
 
+- [004 - Read the Shape of a Java Program](chapters/004-read-the-shape-of-a-java-program.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
