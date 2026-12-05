@@ -113,6 +113,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [048 - Repeat a Known Number of Times with for](chapters/048-repeat-a-known-number-of-times-with-for.md)
 
+- [049 - Build Patterns with Nested for Loops](chapters/049-build-patterns-with-nested-for-loops.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
