@@ -113,6 +113,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [064 - Think in Objects and Responsibilities](chapters/064-think-in-objects-and-responsibilities.md)
 
+- [065 - Create Classes and Objects](chapters/065-create-classes-and-objects.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
