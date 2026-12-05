@@ -153,6 +153,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [082 - Visualize Classes and Object Relationships](chapters/082-visualize-classes-and-object-relationships.md)
 
+### Section 14 - Enums and useful Java APIs
+
+- [083 - Use Enums for Fixed Choices](chapters/083-use-enums-for-fixed-choices.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
