@@ -81,6 +81,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [034 - Solve Number Problems with Math](chapters/034-solve-number-problems-with-math.md)
 
+- [035 - Represent Truth with Booleans](chapters/035-represent-truth-with-booleans.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
