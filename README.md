@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-132 cover Java foundations, object-oriented programming, error handling, problem solving, projects, files, I/O, collections, algorithms, and advanced Java tools with original explanations and solved practice.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-146 cover Java foundations, object-oriented programming, error handling, problem solving, projects, files, I/O, collections, algorithms, and practical Java development with original explanations and solved practice.
 
 ## How to use these notes
 
@@ -248,6 +248,10 @@ The examples begin with small console programs. Java setup and language details 
 - [131 - Learn from Complete Java Examples](chapters/131-learn-from-complete-java-examples.md)
 
 - [132 - Keep a Java Language Quick Reference](chapters/132-keep-a-java-language-quick-reference.md)
+
+### Section 20 - Core Java extensions
+
+- [133 - Throw and Declare Java Exceptions](chapters/133-throw-and-declare-java-exceptions.md)
 
 ## Repository contents
 
