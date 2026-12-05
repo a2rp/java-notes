@@ -99,6 +99,10 @@ The examples begin with small console programs. Java setup and language details 
 - [055 - Use Arrays in Practical Programs](chapters/055-use-arrays-in-practical-programs.md)
 - [056 - Organize Grid Data in Two-Dimensional Arrays](chapters/056-organize-grid-data-in-two-dimensional-arrays.md)
 
+### Section 10 - Methods and scope
+
+- [057 - Organize Programs with Methods](chapters/057-organize-programs-with-methods.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
