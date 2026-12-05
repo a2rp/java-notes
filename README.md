@@ -255,6 +255,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [134 - Implement equals, hashCode, and toString](chapters/134-implement-equals-hashcode-and-tostring.md)
 
+- [135 - Work with Java Queues and Priority Queues](chapters/135-work-with-java-queues-and-priority-queues.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
