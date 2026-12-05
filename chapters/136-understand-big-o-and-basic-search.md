@@ -6,7 +6,7 @@
 
 **Core idea:** Estimate how an algorithm's work grows with input size, then select a correct search method for the data.
 
-| [Previous: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) | [All chapters](../README.md) | [Next: Process Data with Java Streams](137-process-data-with-java-streams.md) |
+| [Previous: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) | [All chapters](../README.md) | [Next: Process Collections with Java Streams](137-process-collections-with-java-streams.md) |
 | --- | :---: | ---: |
 
 ## Read common growth rates
@@ -87,6 +87,5 @@ class SearchMethods {
 }
 ```
 
-| [Previous: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) | [All chapters](../README.md) | [Next: Process Data with Java Streams](137-process-data-with-java-streams.md) |
+| [Previous: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) | [All chapters](../README.md) | [Next: Process Collections with Java Streams](137-process-collections-with-java-streams.md) |
 | --- | :---: | ---: |
-
