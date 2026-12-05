@@ -213,6 +213,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [116 - Map Keys to Values in Java](chapters/116-map-keys-to-values-in-java.md)
 
+- [117 - Look Up Values with HashMap](chapters/117-look-up-values-with-hashmap.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
