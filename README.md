@@ -215,6 +215,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [117 - Look Up Values with HashMap](chapters/117-look-up-values-with-hashmap.md)
 
+- [118 - Sort Map Keys with TreeMap](chapters/118-sort-map-keys-with-treemap.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
