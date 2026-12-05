@@ -27,6 +27,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [007 - Print and Calculate Numbers](chapters/007-print-and-calculate-numbers.md)
 
+- [008 - Add Useful Comments](chapters/008-add-useful-comments.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
