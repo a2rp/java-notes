@@ -77,6 +77,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [032 - Write Special Characters in Strings](chapters/032-write-special-characters-in-strings.md)
 
+- [033 - Build Text with StringBuilder](chapters/033-build-text-with-stringbuilder.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
