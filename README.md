@@ -59,6 +59,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [024 - Calculate with Arithmetic Operators](chapters/024-calculate-with-arithmetic-operators.md)
 
+- [025 - Update Values with Assignment Operators](chapters/025-update-values-with-assignment-operators.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
