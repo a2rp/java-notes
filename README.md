@@ -185,6 +185,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [103 - Write Bytes with FileOutputStream](chapters/103-write-bytes-with-fileoutputstream.md)
 
+- [104 - Read Text with BufferedReader](chapters/104-read-text-efficiently-with-bufferedreader.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
