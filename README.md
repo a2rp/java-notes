@@ -227,6 +227,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [122 - Use Java Wrapper Classes](chapters/122-use-java-wrapper-classes.md)
 
+- [123 - Write Reusable Code with Generics](chapters/123-write-reusable-code-with-generics.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
