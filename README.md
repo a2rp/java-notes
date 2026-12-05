@@ -147,6 +147,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [079 - Share a Contract with Abstract Classes](chapters/079-share-a-contract-with-abstract-classes.md)
 
+- [080 - Define Capabilities with Interfaces](chapters/080-define-capabilities-with-interfaces.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
