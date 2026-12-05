@@ -235,6 +235,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [126 - Run Work with Java Threads](chapters/126-run-work-with-java-threads.md)
 
+- [127 - Write Short Behaviors with Lambdas](chapters/127-write-short-behaviors-with-lambdas.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
