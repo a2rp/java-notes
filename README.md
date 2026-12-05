@@ -201,6 +201,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [110 - Use LinkedList for Sequential Updates](chapters/110-use-linkedlist-for-sequential-updates.md)
 
+- [111 - Sort Lists with Comparators](chapters/111-sort-lists-with-comparators.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
