@@ -277,6 +277,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [143 - Connect Java to Databases with JDBC](chapters/143-connect-java-to-databases-with-jdbc.md)
 
+- [144 - Call HTTP APIs and Handle JSON](chapters/144-call-http-apis-and-handle-json.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
