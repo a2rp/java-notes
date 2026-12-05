@@ -119,6 +119,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [067 - Add Behavior with Class Methods](chapters/067-add-behavior-with-class-methods.md)
 
+- [068 - Practice Designing a Class](chapters/068-practice-designing-a-class.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
