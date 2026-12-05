@@ -135,6 +135,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [074 - Organize Classes with Packages](chapters/074-organize-classes-with-packages.md)
 
+### Section 13 - Inheritance and abstraction
+
+- [075 - Share Common Behavior with Inheritance](chapters/075-share-common-behavior-with-inheritance.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
