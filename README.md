@@ -221,6 +221,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [120 - Iterate Collections Safely](chapters/120-iterate-collections-safely.md)
 
+- [121 - Use Built-in Collection Algorithms](chapters/121-use-built-in-collection-algorithms.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
