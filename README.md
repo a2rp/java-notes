@@ -37,6 +37,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [012 - Choose Valid Variable Names](chapters/012-choose-valid-variable-names.md)
 
+- [013 - Keep Values from Being Reassigned with final](chapters/013-keep-values-from-being-reassigned-with-final.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
