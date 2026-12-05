@@ -41,6 +41,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [017 - Represent True and False with Booleans](chapters/017-represent-true-and-false-with-booleans.md)
 
+- [018 - Store Characters with char](chapters/018-store-characters-with-char.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
