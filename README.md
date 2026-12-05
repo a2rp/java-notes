@@ -163,6 +163,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [085 - Read Console Input with Scanner](chapters/085-read-console-input-with-scanner.md)
 
+- [086 - Work with Java Dates and Times](chapters/086-work-with-java-dates-and-times.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
