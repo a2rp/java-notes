@@ -141,6 +141,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [076 - Customize Behavior with Polymorphism](chapters/076-customize-behavior-with-polymorphism.md)
 
+- [077 - Access Parent Behavior with super](chapters/077-access-parent-behavior-with-super.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
