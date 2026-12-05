@@ -133,6 +133,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [073 - Protect Object State with Encapsulation](chapters/073-protect-object-state-with-encapsulation.md)
 
+- [074 - Organize Classes with Packages](chapters/074-organize-classes-with-packages.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
