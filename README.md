@@ -99,6 +99,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [042 - Combine Conditions with Logical Tests](chapters/042-combine-conditions-with-logical-tests.md)
 
+- [043 - Make Real-Life Decisions with Conditions](chapters/043-make-real-life-decisions-with-conditions.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
