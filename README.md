@@ -171,6 +171,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [096 - Work with Files Safely](chapters/096-work-with-files-safely.md)
 
+- [097 - Create Files and Directories](chapters/097-create-files-and-directories.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
