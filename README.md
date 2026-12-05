@@ -115,6 +115,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [049 - Build Patterns with Nested for Loops](chapters/049-build-patterns-with-nested-for-loops.md)
 
+- [050 - Visit Items with the Enhanced for Loop](chapters/050-visit-items-with-the-enhanced-for-loop.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
