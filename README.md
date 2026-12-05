@@ -29,6 +29,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [008 - Add Useful Comments](chapters/008-add-useful-comments.md)
 
+- [009 - Store Data in Variables](chapters/009-store-data-in-variables.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
