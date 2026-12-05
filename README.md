@@ -33,6 +33,8 @@ The examples begin with small console programs. Java setup and language details 
 - [013 - Keep Values from Being Reassigned with final](chapters/013-keep-values-from-being-reassigned-with-final.md)
 - [014 - Use Variables in Practical Calculations](chapters/014-use-variables-in-practical-calculations.md)
 
+- [015 - Choose the Right Java Data Type](chapters/015-choose-java-data-types.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
