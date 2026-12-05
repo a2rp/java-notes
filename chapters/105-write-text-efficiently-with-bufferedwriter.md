@@ -6,7 +6,7 @@
 
 **Core idea:** Write decoded text efficiently with BufferedWriter, a chosen charset, and explicit create, replace, or append behavior.
 
-| [Previous: Read Text with BufferedReader](chapters/104-read-text-efficiently-with-bufferedreader.md) | [All chapters](README.md) |
+| [Previous: Read Text with BufferedReader](104-read-text-efficiently-with-bufferedreader.md) | [All chapters](../README.md) |
 | --- | :---: |
 
 ## Wrap a writer with buffering
@@ -92,6 +92,5 @@ class WriteTextLines {
 }
 ```
 
-| [Previous: Read Text with BufferedReader](chapters/104-read-text-efficiently-with-bufferedreader.md) | [All chapters](README.md) |
+| [Previous: Read Text with BufferedReader](104-read-text-efficiently-with-bufferedreader.md) | [All chapters](../README.md) |
 | --- | :---: |
-
