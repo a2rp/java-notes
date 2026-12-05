@@ -121,6 +121,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [052 - Control Loop Exits with break](chapters/052-control-loop-exits-with-break.md)
 
+### Section 9 - Java arrays
+
+- [053 - Store Groups of Values in Arrays](chapters/053-store-groups-of-values-in-arrays.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
