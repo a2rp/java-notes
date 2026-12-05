@@ -119,6 +119,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [051 - Repeat Real-Life Tasks with for](chapters/051-repeat-real-life-tasks-with-for.md)
 
+- [052 - Control Loop Exits with break](chapters/052-control-loop-exits-with-break.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
