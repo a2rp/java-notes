@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-056 build from Java foundations and variables through data types, operators, strings, conditions, loops, and arrays.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-063 build from Java foundations and variables through data types, operators, strings, decisions, loops, arrays, methods, and scope.
 
 ## How to use these notes
 
@@ -104,6 +104,8 @@ The examples begin with small console programs. Java setup and language details 
 - [057 - Organize Programs with Methods](chapters/057-organize-programs-with-methods.md)
 
 - [058 - Solve Tasks by Planning Methods](chapters/058-solve-tasks-by-planning-methods.md)
+
+- [059 - Pass Information with Method Parameters](chapters/059-pass-information-with-method-parameters.md)
 
 ## Repository contents
 
