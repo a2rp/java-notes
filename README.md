@@ -267,6 +267,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [139 - Build Java Projects with Maven](chapters/139-build-java-projects-with-maven.md)
 
+- [140 - Use Modern Java Language Features](chapters/140-use-modern-java-language-features.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
