@@ -161,6 +161,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [084 - Add Data to Enum Constants](chapters/084-add-data-to-enum-constants.md)
 
+- [085 - Read Console Input with Scanner](chapters/085-read-console-input-with-scanner.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
