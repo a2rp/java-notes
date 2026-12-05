@@ -275,6 +275,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [142 - Format and Parse Java Dates and Times](chapters/142-format-and-parse-java-dates-and-times.md)
 
+- [143 - Connect Java to Databases with JDBC](chapters/143-connect-java-to-databases-with-jdbc.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
