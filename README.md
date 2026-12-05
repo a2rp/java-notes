@@ -247,6 +247,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [131 - Learn from Complete Java Examples](chapters/131-learn-from-complete-java-examples.md)
 
+- [132 - Keep a Java Language Quick Reference](chapters/132-keep-a-java-language-quick-reference.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
