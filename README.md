@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-086 cover Java foundations, object-oriented programming, and essential language APIs with original explanations and solved practice.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-105 cover Java foundations, object-oriented programming, error handling, problem solving, projects, files, and I/O with original explanations and solved practice.
 
 ## How to use these notes
 
@@ -146,6 +146,10 @@ The examples begin with small console programs. Java setup and language details 
 - [084 - Add Data to Enum Constants](chapters/084-add-data-to-enum-constants.md)
 - [085 - Read Console Input with Scanner](chapters/085-read-console-input-with-scanner.md)
 - [086 - Work with Java Dates and Times](chapters/086-work-with-java-dates-and-times.md)
+
+### Section 15 - Errors, debugging, and problem solving
+
+- [087 - Find and Understand Java Errors](chapters/087-find-and-understand-java-errors.md)
 
 ## Repository contents
 
