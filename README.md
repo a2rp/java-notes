@@ -57,6 +57,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [023 - Use Java Operators in Expressions](chapters/023-use-java-operators-in-expressions.md)
 
+- [024 - Calculate with Arithmetic Operators](chapters/024-calculate-with-arithmetic-operators.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
