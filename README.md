@@ -35,6 +35,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [011 - Declare Related Variables](chapters/011-declare-related-variables.md)
 
+- [012 - Choose Valid Variable Names](chapters/012-choose-valid-variable-names.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
