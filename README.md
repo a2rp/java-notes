@@ -93,6 +93,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [039 - Handle Multiple Cases with else if](chapters/039-handle-multiple-cases-with-else-if.md)
 
+- [040 - Choose Values with the Ternary Operator](chapters/040-choose-values-with-the-ternary-operator.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
