@@ -121,6 +121,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [068 - Practice Designing a Class](chapters/068-practice-designing-a-class.md)
 
+- [069 - Initialize Objects with Constructors](chapters/069-initialize-objects-with-constructors.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
