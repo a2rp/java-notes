@@ -187,6 +187,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [104 - Read Text with BufferedReader](chapters/104-read-text-efficiently-with-bufferedreader.md)
 
+- [105 - Write Text with BufferedWriter](chapters/105-write-text-efficiently-with-bufferedwriter.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
