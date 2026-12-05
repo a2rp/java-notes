@@ -279,6 +279,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [144 - Call HTTP APIs and Handle JSON](chapters/144-call-http-apis-and-handle-json.md)
 
+- [145 - Log and Document Java Programs](chapters/145-log-and-document-java-programs.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
