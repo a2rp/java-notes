@@ -189,6 +189,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [105 - Write Text with BufferedWriter](chapters/105-write-text-efficiently-with-bufferedwriter.md)
 
+### Section 17 - Java collections and algorithms
+
+- [106 - Choose Data Structures for the Job](chapters/106-choose-data-structures-for-the-job.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
