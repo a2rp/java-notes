@@ -263,6 +263,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [137 - Process Collections with Java Streams](chapters/137-process-collections-with-java-streams.md)
 
+- [138 - Test Java Code with JUnit](chapters/138-test-java-code-with-junit.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
