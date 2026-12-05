@@ -85,6 +85,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [036 - Model Decisions with Boolean Values](chapters/036-model-decisions-with-boolean-values.md)
 
+### Section 7 - Conditions and decisions
+
+- [037 - Choose Actions with if](chapters/037-choose-actions-with-if.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
