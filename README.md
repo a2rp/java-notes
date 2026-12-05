@@ -199,6 +199,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [109 - Manage Dynamic Lists with ArrayList](chapters/109-manage-dynamic-lists-with-arraylist.md)
 
+- [110 - Use LinkedList for Sequential Updates](chapters/110-use-linkedlist-for-sequential-updates.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
