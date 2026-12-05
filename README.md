@@ -75,6 +75,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [031 - Combine Strings and Numbers Safely](chapters/031-combine-strings-and-numbers-safely.md)
 
+- [032 - Write Special Characters in Strings](chapters/032-write-special-characters-in-strings.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
