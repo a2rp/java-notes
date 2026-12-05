@@ -31,6 +31,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [009 - Store Data in Variables](chapters/009-store-data-in-variables.md)
 
+- [010 - Display Variables Clearly](chapters/010-display-variables-clearly.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
