@@ -115,6 +115,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [065 - Create Classes and Objects](chapters/065-create-classes-and-objects.md)
 
+- [066 - Store Object State in Fields](chapters/066-store-object-state-in-fields.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
