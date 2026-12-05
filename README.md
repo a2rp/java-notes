@@ -217,6 +217,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [118 - Sort Map Keys with TreeMap](chapters/118-sort-map-keys-with-treemap.md)
 
+- [119 - Preserve Map Insertion Order with LinkedHashMap](chapters/119-preserve-map-insertion-order-with-linkedhashmap.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
