@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. The first 14 chapters cover Java foundations and variables.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-056 build from Java foundations and variables through data types, operators, strings, conditions, loops, and arrays.
 
 ## How to use these notes
 
@@ -128,6 +128,8 @@ The examples begin with small console programs. Java setup and language details 
 - [054 - Process Array Elements with Loops](chapters/054-process-array-elements-with-loops.md)
 
 - [055 - Use Arrays in Practical Programs](chapters/055-use-arrays-in-practical-programs.md)
+
+- [056 - Organize Grid Data in Two-Dimensional Arrays](chapters/056-organize-grid-data-in-two-dimensional-arrays.md)
 
 ## Repository contents
 
