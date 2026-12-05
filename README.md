@@ -269,6 +269,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [140 - Use Modern Java Language Features](chapters/140-use-modern-java-language-features.md)
 
+### Section 22 - Applied Java development
+
+- [141 - Manage Concurrent Tasks Safely](chapters/141-manage-concurrent-tasks-safely.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
