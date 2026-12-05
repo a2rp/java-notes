@@ -145,6 +145,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [078 - Group Related Types with Nested Classes](chapters/078-group-related-types-with-nested-classes.md)
 
+- [079 - Share a Contract with Abstract Classes](chapters/079-share-a-contract-with-abstract-classes.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
