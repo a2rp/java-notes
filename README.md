@@ -123,6 +123,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [069 - Initialize Objects with Constructors](chapters/069-initialize-objects-with-constructors.md)
 
+- [070 - Refer to the Current Object with this](chapters/070-refer-to-the-current-object-with-this.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
