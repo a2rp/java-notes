@@ -47,6 +47,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [019 - Choose Types for Real Values](chapters/019-choose-types-for-real-values.md)
 
+- [020 - Understand Reference Types](chapters/020-understand-reference-types.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
