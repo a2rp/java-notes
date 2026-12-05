@@ -139,6 +139,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [075 - Share Common Behavior with Inheritance](chapters/075-share-common-behavior-with-inheritance.md)
 
+- [076 - Customize Behavior with Polymorphism](chapters/076-customize-behavior-with-polymorphism.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
