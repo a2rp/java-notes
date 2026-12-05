@@ -237,6 +237,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [127 - Write Short Behaviors with Lambdas](chapters/127-write-short-behaviors-with-lambdas.md)
 
+- [128 - Handle Optional Values Clearly](chapters/128-handle-optional-values-clearly.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
