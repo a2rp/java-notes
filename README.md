@@ -83,6 +83,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [035 - Represent Truth with Booleans](chapters/035-represent-truth-with-booleans.md)
 
+- [036 - Model Decisions with Boolean Values](chapters/036-model-decisions-with-boolean-values.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
