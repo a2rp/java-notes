@@ -273,6 +273,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [141 - Manage Concurrent Tasks Safely](chapters/141-manage-concurrent-tasks-safely.md)
 
+- [142 - Format and Parse Java Dates and Times](chapters/142-format-and-parse-java-dates-and-times.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
