@@ -175,6 +175,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [098 - Write Text to Files](chapters/098-write-text-to-files.md)
 
+- [099 - Read Text from Files](chapters/099-read-text-from-files.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
