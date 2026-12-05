@@ -103,6 +103,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [057 - Organize Programs with Methods](chapters/057-organize-programs-with-methods.md)
 
+- [058 - Solve Tasks by Planning Methods](chapters/058-solve-tasks-by-planning-methods.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
