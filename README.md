@@ -101,6 +101,8 @@ The examples begin with small console programs. Java setup and language details 
 
 - [043 - Make Real-Life Decisions with Conditions](chapters/043-make-real-life-decisions-with-conditions.md)
 
+- [044 - Choose a Case with switch](chapters/044-choose-a-case-with-switch.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
