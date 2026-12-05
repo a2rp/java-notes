@@ -1,6 +1,6 @@
 # Java Notes
 
-A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-105 cover Java foundations, object-oriented programming, error handling, problem solving, projects, files, and I/O with original explanations and solved practice.
+A beginner-friendly course for learning Java with original explanations, practical examples, solved review questions, exercises, and coding challenges. Chapters 001-121 cover Java foundations, object-oriented programming, error handling, problem solving, projects, files, I/O, collections, and algorithms with original explanations and solved practice.
 
 ## How to use these notes
 
