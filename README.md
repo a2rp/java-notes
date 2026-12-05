@@ -43,6 +43,10 @@ The examples begin with small console programs. Java setup and language details 
 
 - [018 - Store Characters with char](chapters/018-store-characters-with-char.md)
 
+### Section 4 - Values, strings, and decisions
+
+- [019 - Choose Types for Real Values](chapters/019-choose-types-for-real-values.md)
+
 ## Repository contents
 
 - `chapters/` contains the numbered Java learning notes.
