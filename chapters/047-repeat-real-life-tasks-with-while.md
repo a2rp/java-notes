@@ -68,4 +68,6 @@ class SavingsPlan {
 
 | [Previous: Run a Loop at Least Once with do-while](046-run-a-loop-at-least-once-with-do-while.md) | [All chapters](../README.md) | [Next: Repeat a Known Number of Times with for](048-repeat-a-known-number-of-times-with-for.md) |
 | --- | :---: | ---: |
+## References
 
+- [Loops](https://dev.java/learn/language-basics/)

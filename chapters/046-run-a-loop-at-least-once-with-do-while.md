@@ -69,4 +69,6 @@ class MenuLoop {
 
 | [Previous: Repeat Work with while](045-repeat-work-with-while.md) | [All chapters](../README.md) | [Next: Repeat Real-Life Tasks with while](047-repeat-real-life-tasks-with-while.md) |
 | --- | :---: | ---: |
+## References
 
+- [do statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

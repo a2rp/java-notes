@@ -78,4 +78,6 @@ class BookingDecision {
 
 | [Previous: Combine Conditions with Logical Tests](042-combine-conditions-with-logical-tests.md) | [All chapters](../README.md) | [Next: Choose a Case with switch](044-choose-a-case-with-switch.md) |
 | --- | :---: | ---: |
+## References
 
+- [Control flow statements](https://dev.java/learn/language-basics/)

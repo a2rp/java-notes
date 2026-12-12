@@ -60,4 +60,6 @@ class DeliveryMessage {
 
 | [Previous: Handle Multiple Cases with else if](039-handle-multiple-cases-with-else-if.md) | [All chapters](../README.md) | [Next: Organize Nested if Conditions](041-organize-nested-if-conditions.md) |
 | --- | :---: | ---: |
+## References
 
+- [Conditional operator](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

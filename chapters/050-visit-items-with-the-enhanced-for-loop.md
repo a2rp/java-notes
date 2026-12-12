@@ -70,4 +70,6 @@ class StepAverage {
 
 | [Previous: Build Patterns with Nested for Loops](049-build-patterns-with-nested-for-loops.md) | [All chapters](../README.md) | [Next: Repeat Real-Life Tasks with for](051-repeat-real-life-tasks-with-for.md) |
 | --- | :---: | ---: |
+## References
 
+- [Enhanced for statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

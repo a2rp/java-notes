@@ -80,4 +80,6 @@ class ScoreBand {
 
 | [Previous: Provide an Alternative with else](038-provide-an-alternative-with-else.md) | [All chapters](../README.md) | [Next: Choose Values with the Ternary Operator](040-choose-values-with-the-ternary-operator.md) |
 | --- | :---: | ---: |
+## References
 
+- [Conditional statements](https://dev.java/learn/language-basics/)

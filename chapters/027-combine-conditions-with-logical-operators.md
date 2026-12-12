@@ -77,4 +77,6 @@ class BorrowRule {
 
 | [Previous: Compare Values Correctly](026-compare-values-correctly.md) | [All chapters](../README.md) | [Next: Understand Operator Precedence](028-understand-operator-precedence.md) |
 | --- | :---: | ---: |
+## References
 
+- [Boolean operators](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

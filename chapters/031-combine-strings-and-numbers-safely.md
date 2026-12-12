@@ -74,4 +74,6 @@ class CartSummary {
 
 | [Previous: Join Text with String Concatenation](030-join-text-with-string-concatenation.md) | [All chapters](../README.md) | [Next: Write Special Characters in Strings](032-write-special-characters-in-strings.md) |
 | --- | :---: | ---: |
+## References
 
+- [Numbers and strings](https://dev.java/learn/language/constructs/basics/strings/)

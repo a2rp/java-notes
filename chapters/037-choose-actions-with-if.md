@@ -71,4 +71,6 @@ class ShippingRule {
 
 | [Previous: Model Decisions with Boolean Values](036-model-decisions-with-boolean-values.md) | [All chapters](../README.md) | [Next: Provide an Alternative with else](038-provide-an-alternative-with-else.md) |
 | --- | :---: | ---: |
+## References
 
+- [if statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

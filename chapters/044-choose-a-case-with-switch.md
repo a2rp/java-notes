@@ -92,4 +92,6 @@ class RatingLabel {
 
 | [Previous: Make Real-Life Decisions with Conditions](043-make-real-life-decisions-with-conditions.md) | [All chapters](../README.md) | [Next: Repeat Work with while](045-repeat-work-with-while.md) |
 | --- | :---: | ---: |
+## References
 
+- [switch statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

@@ -79,4 +79,6 @@ class Attendance {
 
 | [Previous: Choose Actions with if](037-choose-actions-with-if.md) | [All chapters](../README.md) | [Next: Handle Multiple Cases with else if](039-handle-multiple-cases-with-else-if.md) |
 | --- | :---: | ---: |
+## References
 
+- [if-then-else statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

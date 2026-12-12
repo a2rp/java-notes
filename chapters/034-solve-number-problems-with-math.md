@@ -69,4 +69,6 @@ class CircleArea {
 
 | [Previous: Build Text with StringBuilder](033-build-text-with-stringbuilder.md) | [All chapters](../README.md) | [Next: Represent Truth with Booleans](035-represent-truth-with-booleans.md) |
 | --- | :---: | ---: |
+## References
 
+- [Math API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Math.html)

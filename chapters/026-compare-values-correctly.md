@@ -70,4 +70,6 @@ class PassCheck {
 
 | [Previous: Update Values with Assignment Operators](025-update-values-with-assignment-operators.md) | [All chapters](../README.md) | [Next: Combine Conditions with Logical Operators](027-combine-conditions-with-logical-operators.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java relational operators](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

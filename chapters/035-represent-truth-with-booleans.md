@@ -67,4 +67,6 @@ class ResultStatus {
 
 | [Previous: Solve Number Problems with Math](034-solve-number-problems-with-math.md) | [All chapters](../README.md) | [Next: Model Decisions with Boolean Values](036-model-decisions-with-boolean-values.md) |
 | --- | :---: | ---: |
+## References
 
+- [Primitive types: boolean](https://dev.java/learn/language/constructs/basics/primitive-types/)

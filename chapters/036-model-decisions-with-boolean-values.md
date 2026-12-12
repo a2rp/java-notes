@@ -68,4 +68,6 @@ class BorrowStatus {
 
 | [Previous: Represent Truth with Booleans](035-represent-truth-with-booleans.md) | [All chapters](../README.md) | [Next: Choose Actions with if](037-choose-actions-with-if.md) |
 | --- | :---: | ---: |
+## References
 
+- [Boolean expressions](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

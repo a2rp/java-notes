@@ -72,4 +72,6 @@ class ReceiptLine {
 
 | [Previous: Build and Inspect Java Strings](029-build-and-inspect-java-strings.md) | [All chapters](../README.md) | [Next: Combine Strings and Numbers Safely](031-combine-strings-and-numbers-safely.md) |
 | --- | :---: | ---: |
+## References
 
+- [String concatenation](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

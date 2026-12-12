@@ -63,4 +63,6 @@ class SumToHundred {
 
 | [Previous: Repeat Real-Life Tasks with while](047-repeat-real-life-tasks-with-while.md) | [All chapters](../README.md) | [Next: Build Patterns with Nested for Loops](049-build-patterns-with-nested-for-loops.md) |
 | --- | :---: | ---: |
+## References
 
+- [for statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

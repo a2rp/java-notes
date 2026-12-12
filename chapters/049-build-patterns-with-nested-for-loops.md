@@ -71,4 +71,6 @@ class SmallMultiplicationTable {
 
 | [Previous: Repeat a Known Number of Times with for](048-repeat-a-known-number-of-times-with-for.md) | [All chapters](../README.md) | [Next: Visit Items with the Enhanced for Loop](050-visit-items-with-the-enhanced-for-loop.md) |
 | --- | :---: | ---: |
+## References
 
+- [Nested loops](https://dev.java/learn/language-basics/)

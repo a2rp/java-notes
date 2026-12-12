@@ -77,4 +77,6 @@ class NameList {
 
 | [Previous: Write Special Characters in Strings](032-write-special-characters-in-strings.md) | [All chapters](../README.md) | [Next: Solve Number Problems with Math](034-solve-number-problems-with-math.md) |
 | --- | :---: | ---: |
+## References
 
+- [StringBuilder API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/StringBuilder.html)

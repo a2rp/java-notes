@@ -70,4 +70,6 @@ class CheckoutMath {
 
 | [Previous: Combine Conditions with Logical Operators](027-combine-conditions-with-logical-operators.md) | [All chapters](../README.md) | [Next: Build and Inspect Java Strings](029-build-and-inspect-java-strings.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java operator precedence](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

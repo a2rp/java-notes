@@ -77,4 +77,6 @@ class SubmissionRule {
 
 | [Previous: Organize Nested if Conditions](041-organize-nested-if-conditions.md) | [All chapters](../README.md) | [Next: Make Real-Life Decisions with Conditions](043-make-real-life-decisions-with-conditions.md) |
 | --- | :---: | ---: |
+## References
 
+- [Conditional-and and conditional-or operators](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

@@ -74,4 +74,6 @@ class CourseAccess {
 
 | [Previous: Choose Values with the Ternary Operator](040-choose-values-with-the-ternary-operator.md) | [All chapters](../README.md) | [Next: Combine Conditions with Logical Tests](042-combine-conditions-with-logical-tests.md) |
 | --- | :---: | ---: |
+## References
 
+- [if statements](https://dev.java/learn/language-basics/)

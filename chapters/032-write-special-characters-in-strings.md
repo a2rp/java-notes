@@ -61,4 +61,6 @@ class TextCard {
 
 | [Previous: Combine Strings and Numbers Safely](031-combine-strings-and-numbers-safely.md) | [All chapters](../README.md) | [Next: Build Text with StringBuilder](033-build-text-with-stringbuilder.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java string and character literals](https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html)

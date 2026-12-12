@@ -72,4 +72,6 @@ class FeeCounter {
 
 | [Previous: Choose a Case with switch](044-choose-a-case-with-switch.md) | [All chapters](../README.md) | [Next: Run a Loop at Least Once with do-while](046-run-a-loop-at-least-once-with-do-while.md) |
 | --- | :---: | ---: |
+## References
 
+- [while statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

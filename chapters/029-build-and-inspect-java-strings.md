@@ -81,4 +81,6 @@ class UsernameInspector {
 
 | [Previous: Understand Operator Precedence](028-understand-operator-precedence.md) | [All chapters](../README.md) | [Next: Join Text with String Concatenation](030-join-text-with-string-concatenation.md) |
 | --- | :---: | ---: |
+## References
 
+- [Strings in Java](https://dev.java/learn/language/constructs/basics/strings/)
