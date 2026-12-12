@@ -90,4 +90,6 @@ class VolumeDemo {
 
 | [Previous: Use Non-Access Modifiers](072-use-non-access-modifiers.md) | [All chapters](../README.md) | [Next: Organize Classes with Packages](074-organize-classes-with-packages.md) |
 | --- | :---: | ---: |
+## References
 
+- [Encapsulation](https://dev.java/learn/classes-objects/)

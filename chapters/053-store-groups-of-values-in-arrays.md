@@ -81,4 +81,6 @@ class TemperatureLog {
 
 | [Previous: Control Loop Exits with break](052-control-loop-exits-with-break.md) | [All chapters](../README.md) | [Next: Process Array Elements with Loops](054-process-array-elements-with-loops.md) |
 | --- | :---: | ---: |
+## References
 
+- [Arrays in Java](https://dev.java/learn/language-basics/)

@@ -82,4 +82,6 @@ class WeeklyExpenses {
 
 | [Previous: Process Array Elements with Loops](054-process-array-elements-with-loops.md) | [All chapters](../README.md) | [Next: Organize Grid Data in Two-Dimensional Arrays](056-organize-grid-data-in-two-dimensional-arrays.md) |
 | --- | :---: | ---: |
+## References
 
+- [Arrays](https://docs.oracle.com/javase/specs/jls/se25/html/jls-10.html)

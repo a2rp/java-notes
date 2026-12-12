@@ -95,4 +95,6 @@ class VisitCounter {
 
 | [Previous: Overload Methods for Different Inputs](061-overload-methods-for-different-inputs.md) | [All chapters](../README.md) | [Next: Solve Problems with Recursion](063-solve-problems-with-recursion.md) |
 | --- | :---: | ---: |
+## References
 
+- [Scope of a declaration](https://docs.oracle.com/javase/specs/jls/se25/html/jls-6.html)

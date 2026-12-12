@@ -99,4 +99,6 @@ class RoomLayout {
 
 | [Previous: Use Arrays in Practical Programs](055-use-arrays-in-practical-programs.md) | [All chapters](../README.md) |
 | --- | :---: |
+## References
 
+- [Multidimensional arrays](https://docs.oracle.com/javase/specs/jls/se25/html/jls-10.html)

@@ -62,4 +62,6 @@ class ParkingCost {
 
 | [Previous: Visit Items with the Enhanced for Loop](050-visit-items-with-the-enhanced-for-loop.md) | [All chapters](../README.md) | [Next: Control Loop Exits with break](052-control-loop-exits-with-break.md) |
 | --- | :---: | ---: |
+## References
 
+- [for statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

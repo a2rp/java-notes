@@ -74,4 +74,6 @@ class LightDemo {
 
 | [Previous: Solve Problems with Recursion](063-solve-problems-with-recursion.md) | [All chapters](../README.md) | [Next: Create Classes and Objects](065-create-classes-and-objects.md) |
 | --- | :---: | ---: |
+## References
 
+- [Object-oriented programming](https://dev.java/learn/classes-objects/)

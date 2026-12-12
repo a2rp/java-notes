@@ -85,4 +85,6 @@ class PlaylistDemo {
 
 | [Previous: Think in Objects and Responsibilities](064-think-in-objects-and-responsibilities.md) | [All chapters](../README.md) | [Next: Store Object State in Fields](066-store-object-state-in-fields.md) |
 | --- | :---: | ---: |
+## References
 
+- [Classes and objects](https://dev.java/learn/classes-objects/)

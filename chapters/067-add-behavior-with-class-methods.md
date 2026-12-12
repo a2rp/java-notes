@@ -94,4 +94,6 @@ class WalletDemo {
 
 | [Previous: Store Object State in Fields](066-store-object-state-in-fields.md) | [All chapters](../README.md) | [Next: Practice Designing a Class](068-practice-designing-a-class.md) |
 | --- | :---: | ---: |
+## References
 
+- [Methods](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

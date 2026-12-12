@@ -83,4 +83,6 @@ class PlantShelf {
 
 | [Previous: Create Classes and Objects](065-create-classes-and-objects.md) | [All chapters](../README.md) | [Next: Add Behavior with Class Methods](067-add-behavior-with-class-methods.md) |
 | --- | :---: | ---: |
+## References
 
+- [Fields](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

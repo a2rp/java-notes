@@ -86,4 +86,6 @@ class CourseWelcome {
 
 | [Previous: Organize Grid Data in Two-Dimensional Arrays](056-organize-grid-data-in-two-dimensional-arrays.md) | [All chapters](../README.md) | [Next: Solve Tasks by Planning Methods](058-solve-tasks-by-planning-methods.md) |
 | --- | :---: | ---: |
+## References
 
+- [Methods](https://dev.java/learn/classes-objects/)

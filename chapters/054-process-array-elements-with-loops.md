@@ -95,4 +95,6 @@ class ScoreSummary {
 
 | [Previous: Store Groups of Values in Arrays](053-store-groups-of-values-in-arrays.md) | [All chapters](../README.md) | [Next: Use Arrays in Practical Programs](055-use-arrays-in-practical-programs.md) |
 | --- | :---: | ---: |
+## References
 
+- [Arrays and loops](https://dev.java/learn/language-basics/)

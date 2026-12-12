@@ -79,4 +79,6 @@ class ProductLabels {
 
 | [Previous: Solve Tasks by Planning Methods](058-solve-tasks-by-planning-methods.md) | [All chapters](../README.md) | [Next: Return Results from Methods](060-return-results-from-methods.md) |
 | --- | :---: | ---: |
+## References
 
+- [Method parameters](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

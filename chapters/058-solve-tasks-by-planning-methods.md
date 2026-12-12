@@ -74,4 +74,6 @@ class RectangleArea {
 
 | [Previous: Organize Programs with Methods](057-organize-programs-with-methods.md) | [All chapters](../README.md) | [Next: Pass Information with Method Parameters](059-pass-information-with-method-parameters.md) |
 | --- | :---: | ---: |
+## References
 
+- [Methods in Java](https://dev.java/learn/classes-objects/)

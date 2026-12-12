@@ -82,4 +82,6 @@ class DiscountCalculator {
 
 | [Previous: Pass Information with Method Parameters](059-pass-information-with-method-parameters.md) | [All chapters](../README.md) | [Next: Overload Methods for Different Inputs](061-overload-methods-for-different-inputs.md) |
 | --- | :---: | ---: |
+## References
 
+- [Method return types](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

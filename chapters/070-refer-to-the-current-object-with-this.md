@@ -108,4 +108,6 @@ class BookDemo {
 
 | [Previous: Initialize Objects with Constructors](069-initialize-objects-with-constructors.md) | [All chapters](../README.md) | [Next: Control Access with Access Modifiers](071-control-access-with-access-modifiers.md) |
 | --- | :---: | ---: |
+## References
 
+- [this keyword](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

@@ -98,4 +98,6 @@ class BadgeDemo {
 
 | [Previous: Control Access with Access Modifiers](071-control-access-with-access-modifiers.md) | [All chapters](../README.md) | [Next: Protect Object State with Encapsulation](073-protect-object-state-with-encapsulation.md) |
 | --- | :---: | ---: |
+## References
 
+- [Class modifiers](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

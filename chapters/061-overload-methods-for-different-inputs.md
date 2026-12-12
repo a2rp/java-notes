@@ -81,4 +81,6 @@ class ShapeArea {
 
 | [Previous: Return Results from Methods](060-return-results-from-methods.md) | [All chapters](../README.md) | [Next: Understand Variable Scope](062-understand-variable-scope.md) |
 | --- | :---: | ---: |
+## References
 
+- [Overloading](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

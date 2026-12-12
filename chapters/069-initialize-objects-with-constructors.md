@@ -102,4 +102,6 @@ class CourseDemo {
 
 | [Previous: Practice Designing a Class](068-practice-designing-a-class.md) | [All chapters](../README.md) | [Next: Refer to the Current Object with this](070-refer-to-the-current-object-with-this.md) |
 | --- | :---: | ---: |
+## References
 
+- [Constructors](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

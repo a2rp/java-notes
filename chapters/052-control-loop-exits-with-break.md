@@ -87,4 +87,6 @@ class FindNegative {
 
 | [Previous: Repeat Real-Life Tasks with for](051-repeat-real-life-tasks-with-for.md) | [All chapters](../README.md) | [Next: Store Groups of Values in Arrays](053-store-groups-of-values-in-arrays.md) |
 | --- | :---: | ---: |
+## References
 
+- [break statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

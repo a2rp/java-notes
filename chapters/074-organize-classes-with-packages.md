@@ -73,4 +73,6 @@ class CourseShelf {
 
 | [Previous: Protect Object State with Encapsulation](073-protect-object-state-with-encapsulation.md) | [All chapters](../README.md) | [Next: Share Common Behavior with Inheritance](075-share-common-behavior-with-inheritance.md) |
 | --- | :---: | ---: |
+## References
 
+- [Packages](https://dev.java/learn/packages/)

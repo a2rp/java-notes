@@ -85,4 +85,6 @@ For the sample, the result is 120. This simple implementation is intended for sm
 
 | [Previous: Understand Variable Scope](062-understand-variable-scope.md) | [All chapters](../README.md) |
 | --- | :---: |
+## References
 
+- [Recursion and methods](https://dev.java/learn/classes-objects/)

@@ -81,4 +81,6 @@ class FanDemo {
 
 | [Previous: Organize Classes with Packages](074-organize-classes-with-packages.md) | [All chapters](../README.md) | [Next: Customize Behavior with Polymorphism](076-customize-behavior-with-polymorphism.md) |
 | --- | :---: | ---: |
+## References
 
+- [Inheritance](https://dev.java/learn/inheritance/)

@@ -76,4 +76,6 @@ class AccountDemo {
 
 | [Previous: Refer to the Current Object with this](070-refer-to-the-current-object-with-this.md) | [All chapters](../README.md) | [Next: Use Non-Access Modifiers](072-use-non-access-modifiers.md) |
 | --- | :---: | ---: |
+## References
 
+- [Access control](https://docs.oracle.com/javase/specs/jls/se25/html/jls-6.html)
