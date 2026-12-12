@@ -75,4 +75,6 @@ class CollectionsFrameworkDemo {
 
 | [Previous: Choose Data Structures for the Job](106-choose-data-structures-for-the-job.md) | [All chapters](../README.md) | [Next: Work with Java Lists](108-work-with-java-lists.md) |
 | --- | :---: | ---: |
+## References
 
+- [Collections framework](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/doc-files/coll-index.html)

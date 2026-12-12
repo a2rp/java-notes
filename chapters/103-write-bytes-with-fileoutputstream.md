@@ -81,4 +81,6 @@ class WriteBinaryBytes {
 
 | [Previous: Read Bytes with FileInputStream](102-read-bytes-with-fileinputstream.md) | [All chapters](../README.md) | [Next: Read Text with BufferedReader](104-read-text-efficiently-with-bufferedreader.md) |
 | --- | :---: | ---: |
+## References
 
+- [FileOutputStream API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/FileOutputStream.html)

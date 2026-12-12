@@ -81,4 +81,6 @@ class ListBasics {
 
 | [Previous: Understand the Java Collections Framework](107-understand-the-java-collections-framework.md) | [All chapters](../README.md) | [Next: Manage Dynamic Lists with ArrayList](109-manage-dynamic-lists-with-arraylist.md) |
 | --- | :---: | ---: |
+## References
 
+- [List interface](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/List.html)

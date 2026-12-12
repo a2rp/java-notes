@@ -85,4 +85,6 @@ class PickADataStructure {
 
 | [Previous: Write Text with BufferedWriter](105-write-text-efficiently-with-bufferedwriter.md) | [All chapters](../README.md) | [Next: Understand the Java Collections Framework](107-understand-the-java-collections-framework.md) |
 | --- | :---: | ---: |
+## References
 
+- [Collections framework overview](https://dev.java/learn/api/collections-framework/)

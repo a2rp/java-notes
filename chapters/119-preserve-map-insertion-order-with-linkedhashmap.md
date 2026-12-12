@@ -77,4 +77,6 @@ class OrderedScores {
 
 | [Previous: Sort Map Keys with TreeMap](118-sort-map-keys-with-treemap.md) | [All chapters](../README.md) | [Next: Iterate Collections Safely](120-iterate-collections-safely.md) |
 | --- | :---: | ---: |
+## References
 
+- [LinkedHashMap API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/LinkedHashMap.html)

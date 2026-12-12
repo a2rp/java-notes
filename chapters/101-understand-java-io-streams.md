@@ -91,4 +91,6 @@ class CopyByteStream {
 
 | [Previous: Delete Files Safely](100-delete-files-safely.md) | [All chapters](../README.md) | [Next: Read Text with BufferedReader](104-read-text-efficiently-with-bufferedreader.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java I/O tutorial](https://dev.java/learn/java-io/)

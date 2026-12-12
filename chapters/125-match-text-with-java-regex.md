@@ -79,4 +79,6 @@ class ExtractOrderIds {
 
 | [Previous: Describe Code with Java Annotations](124-describe-code-with-java-annotations.md) | [All chapters](../README.md) | [Next: Run Work with Java Threads](126-run-work-with-java-threads.md) |
 | --- | :---: | ---: |
+## References
 
+- [Pattern API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/regex/Pattern.html)

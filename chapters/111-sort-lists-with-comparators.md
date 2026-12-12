@@ -81,4 +81,6 @@ class SortNames {
 
 | [Previous: Use LinkedList for Sequential Updates](110-use-linkedlist-for-sequential-updates.md) | [All chapters](../README.md) | [Next: Use Sets for Unique Values](112-use-sets-for-unique-values.md) |
 | --- | :---: | ---: |
+## References
 
+- [Comparator API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Comparator.html)

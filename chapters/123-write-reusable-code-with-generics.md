@@ -85,4 +85,6 @@ class GenericPair {
 
 | [Previous: Use Java Wrapper Classes](122-use-java-wrapper-classes.md) | [All chapters](../README.md) | [Next: Describe Code with Java Annotations](124-describe-code-with-java-annotations.md) |
 | --- | :---: | ---: |
+## References
 
+- [Generics tutorial](https://dev.java/learn/generics/)

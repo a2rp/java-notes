@@ -77,4 +77,6 @@ class UniqueTags {
 
 | [Previous: Sort Lists with Comparators](111-sort-lists-with-comparators.md) | [All chapters](../README.md) | [Next: Store Unique Values with HashSet](113-store-unique-values-with-hashset.md) |
 | --- | :---: | ---: |
+## References
 
+- [Set interface](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Set.html)

@@ -78,4 +78,6 @@ class FirstSeenTags {
 
 | [Previous: Keep Values Sorted with TreeSet](114-keep-values-sorted-with-treeset.md) | [All chapters](../README.md) | [Next: Map Keys to Values in Java](116-map-keys-to-values-in-java.md) |
 | --- | :---: | ---: |
+## References
 
+- [LinkedHashSet API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/LinkedHashSet.html)

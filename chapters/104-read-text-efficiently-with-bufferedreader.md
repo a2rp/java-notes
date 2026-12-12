@@ -95,4 +95,6 @@ class CountTextLines {
 
 | [Previous: Write Bytes with FileOutputStream](103-write-bytes-with-fileoutputstream.md) | [All chapters](../README.md) | [Next: Write Text with BufferedWriter](105-write-text-efficiently-with-bufferedwriter.md) |
 | --- | :---: | ---: |
+## References
 
+- [BufferedReader API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/BufferedReader.html)

@@ -79,4 +79,6 @@ class ReadingQueue {
 
 | [Previous: Work with Java Lists](108-work-with-java-lists.md) | [All chapters](../README.md) | [Next: Use LinkedList for Sequential Updates](110-use-linkedlist-for-sequential-updates.md) |
 | --- | :---: | ---: |
+## References
 
+- [ArrayList API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayList.html)

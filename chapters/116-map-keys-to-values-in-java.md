@@ -76,4 +76,6 @@ class StockLookup {
 
 | [Previous: Preserve Insertion Order with LinkedHashSet](115-preserve-insertion-order-with-linkedhashset.md) | [All chapters](../README.md) | [Next: Look Up Values with HashMap](117-look-up-values-with-hashmap.md) |
 | --- | :---: | ---: |
+## References
 
+- [Map interface](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html)

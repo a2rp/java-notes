@@ -87,4 +87,6 @@ class AnnotatedExample {
 
 | [Previous: Write Reusable Code with Generics](123-write-reusable-code-with-generics.md) | [All chapters](../README.md) | [Next: Match Text with Java Regular Expressions](125-match-text-with-java-regex.md) |
 | --- | :---: | ---: |
+## References
 
+- [Annotations tutorial](https://dev.java/learn/annotations/)

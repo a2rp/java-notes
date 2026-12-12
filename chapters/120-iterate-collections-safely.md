@@ -80,4 +80,6 @@ class RemoveShortWords {
 
 | [Previous: Preserve Map Insertion Order with LinkedHashMap](119-preserve-map-insertion-order-with-linkedhashmap.md) | [All chapters](../README.md) | [Next: Use Built-in Collection Algorithms](121-use-built-in-collection-algorithms.md) |
 | --- | :---: | ---: |
+## References
 
+- [Iterator API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Iterator.html)

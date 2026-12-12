@@ -79,4 +79,6 @@ class WordFrequency {
 
 | [Previous: Map Keys to Values in Java](116-map-keys-to-values-in-java.md) | [All chapters](../README.md) | [Next: Sort Map Keys with TreeMap](118-sort-map-keys-with-treemap.md) |
 | --- | :---: | ---: |
+## References
 
+- [HashMap API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/HashMap.html)

@@ -94,3 +94,6 @@ class WriteTextLines {
 
 | [Previous: Read Text with BufferedReader](104-read-text-efficiently-with-bufferedreader.md) | [All chapters](../README.md) |
 | --- | :---: |
+## References
+
+- [BufferedWriter API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/BufferedWriter.html)

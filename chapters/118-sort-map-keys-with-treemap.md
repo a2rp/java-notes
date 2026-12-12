@@ -80,4 +80,6 @@ class SortedInventory {
 
 | [Previous: Look Up Values with HashMap](117-look-up-values-with-hashmap.md) | [All chapters](../README.md) | [Next: Preserve Map Insertion Order with LinkedHashMap](119-preserve-map-insertion-order-with-linkedhashmap.md) |
 | --- | :---: | ---: |
+## References
 
+- [TreeMap API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TreeMap.html)

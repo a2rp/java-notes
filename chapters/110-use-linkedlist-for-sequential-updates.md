@@ -77,4 +77,6 @@ class LinkedQueueDemo {
 
 | [Previous: Manage Dynamic Lists with ArrayList](109-manage-dynamic-lists-with-arraylist.md) | [All chapters](../README.md) | [Next: Sort Lists with Comparators](111-sort-lists-with-comparators.md) |
 | --- | :---: | ---: |
+## References
 
+- [LinkedList API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/LinkedList.html)

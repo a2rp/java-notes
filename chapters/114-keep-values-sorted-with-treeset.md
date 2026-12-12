@@ -86,4 +86,6 @@ class SortedScores {
 
 | [Previous: Store Unique Values with HashSet](113-store-unique-values-with-hashset.md) | [All chapters](../README.md) | [Next: Preserve Insertion Order with LinkedHashSet](115-preserve-insertion-order-with-linkedhashset.md) |
 | --- | :---: | ---: |
+## References
 
+- [TreeSet API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/TreeSet.html)

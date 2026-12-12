@@ -98,4 +98,6 @@ class CopyWithFileInputStream {
 
 | [Previous: Understand Java I/O Streams](101-understand-java-io-streams.md) | [All chapters](../README.md) | [Next: Write Bytes with FileOutputStream](103-write-bytes-with-fileoutputstream.md) |
 | --- | :---: | ---: |
+## References
 
+- [FileInputStream API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/FileInputStream.html)
