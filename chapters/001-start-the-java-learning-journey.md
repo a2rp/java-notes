@@ -94,3 +94,6 @@ I am learning Java one idea at a time.
 
 | [All chapters](../README.md) | [Next: Understand Java and the JVM](002-understand-java-and-the-jvm.md) |
 | :--- | ---: |
+## References
+
+- [Dev.java learning tutorials](https://dev.java/learn/)

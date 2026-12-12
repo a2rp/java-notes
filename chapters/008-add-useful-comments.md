@@ -110,3 +110,6 @@ The comments explain the purpose and do not appear in the output.
 
 | [Previous: Print and Calculate Numbers](007-print-and-calculate-numbers.md) | [All chapters](../README.md) | [Next: Store Data in Variables](009-store-data-in-variables.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java Language Specification: comments](https://docs.oracle.com/javase/specs/jls/se25/html/jls-3.html)

@@ -103,3 +103,6 @@ The compiler checks my source code.
 
 | [Previous: Understand Java and the JVM](002-understand-java-and-the-jvm.md) | [All chapters](../README.md) | [Next: Read the Shape of a Java Program](004-read-the-shape-of-a-java-program.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java downloads and getting started](https://dev.java/learn/first-steps/)

@@ -105,3 +105,6 @@ Lessons remaining: 6
 
 | [Previous: Store Data in Variables](009-store-data-in-variables.md) | [All chapters](../README.md) | [Next: Declare Related Variables](011-declare-related-variables.md) |
 | --- | :---: | ---: |
+## References
+
+- [Formatting output with printf](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html)

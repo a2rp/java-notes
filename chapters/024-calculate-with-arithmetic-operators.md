@@ -74,4 +74,6 @@ class TimeBreakdown {
 
 | [Previous: Use Java Operators in Expressions](023-use-java-operators-in-expressions.md) | [All chapters](../README.md) | [Next: Update Values with Assignment Operators](025-update-values-with-assignment-operators.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java Language Specification: operators](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

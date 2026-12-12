@@ -94,4 +94,6 @@ class BookCopy {
 
 | [Previous: Store Characters with char](018-store-characters-with-char.md) | [All chapters](../README.md) | [Next: Understand Reference Types](020-understand-reference-types.md) |
 | --- | :---: | ---: |
+## References
 
+- [Primitive types: floating-point](https://dev.java/learn/language/constructs/basics/primitive-types/)

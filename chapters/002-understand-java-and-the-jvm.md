@@ -89,3 +89,6 @@ Chapter 2 introduces the JVM.
 
 | [Previous: Start the Java Learning Journey](001-start-the-java-learning-journey.md) | [All chapters](../README.md) | [Next: Install Java and Run Your First Program](003-install-java-and-run-your-first-program.md) |
 | --- | :---: | ---: |
+## References
+
+- [The Java Virtual Machine Specification](https://docs.oracle.com/javase/specs/)

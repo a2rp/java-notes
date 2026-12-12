@@ -78,4 +78,6 @@ class RectangleCheck {
 
 | [Previous: Convert Values with Type Casting](022-convert-values-with-type-casting.md) | [All chapters](../README.md) | [Next: Calculate with Arithmetic Operators](024-calculate-with-arithmetic-operators.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java operators](https://dev.java/learn/language-basics/)

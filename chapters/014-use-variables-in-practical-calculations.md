@@ -127,3 +127,6 @@ Final total: 75.5
 
 | [Previous: Keep Values from Being Reassigned with final](013-keep-values-from-being-reassigned-with-final.md) | [All chapters](../README.md) | Course complete |
 | --- | :---: | ---: |
+## References
+
+- [Operators in Java programs](https://dev.java/learn/language-basics/)

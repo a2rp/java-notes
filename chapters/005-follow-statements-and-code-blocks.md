@@ -135,3 +135,6 @@ Pune
 
 | [Previous: Read the Shape of a Java Program](004-read-the-shape-of-a-java-program.md) | [All chapters](../README.md) | [Next: Display Text and Values](006-display-text-and-values.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java Language Specification: blocks and statements](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

@@ -86,4 +86,6 @@ class OrderSummary {
 
 | [Previous: Understand Reference Types](020-understand-reference-types.md) | [All chapters](../README.md) | [Next: Convert Values with Type Casting](022-convert-values-with-type-casting.md) |
 | --- | :---: | ---: |
+## References
 
+- [The var type identifier](https://dev.java/learn/language-basics/)

@@ -76,4 +76,6 @@ class BalanceUpdate {
 
 | [Previous: Calculate with Arithmetic Operators](024-calculate-with-arithmetic-operators.md) | [All chapters](../README.md) | [Next: Compare Values Correctly](026-compare-values-correctly.md) |
 | --- | :---: | ---: |
+## References
 
+- [Assignment operators](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

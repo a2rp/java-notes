@@ -100,4 +100,6 @@ class ReadingRecord {
 
 | [Previous: Use Variables in Practical Calculations](014-use-variables-in-practical-calculations.md) | [All chapters](../README.md) | [Next: Store Whole and Decimal Numbers](016-store-whole-and-decimal-numbers.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java Language Basics](https://dev.java/learn/language-basics/)

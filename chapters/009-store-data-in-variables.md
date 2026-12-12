@@ -113,3 +113,6 @@ Available: true
 
 | [Previous: Add Useful Comments](008-add-useful-comments.md) | [All chapters](../README.md) | [Next: Display Variables Clearly](010-display-variables-clearly.md) |
 | --- | :---: | ---: |
+## References
+
+- [Creating variables and naming them](https://dev.java/learn/language-basics/variables/)

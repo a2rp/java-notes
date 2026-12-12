@@ -87,4 +87,6 @@ class StudentMark {
 
 | [Previous: Represent True and False with Booleans](017-represent-true-and-false-with-booleans.md) | [All chapters](../README.md) | [Next: Choose Types for Real Values](019-choose-types-for-real-values.md) |
 | --- | :---: | ---: |
+## References
 
+- [Primitive types: char](https://dev.java/learn/language/constructs/basics/primitive-types/)

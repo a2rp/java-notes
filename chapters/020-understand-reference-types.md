@@ -99,4 +99,6 @@ class ProfileDemo {
 
 | [Previous: Choose Types for Real Values](019-choose-types-for-real-values.md) | [All chapters](../README.md) | [Next: Infer Local Variable Types with var](021-infer-local-variable-types-with-var.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java objects and classes](https://dev.java/learn/classes-objects/)

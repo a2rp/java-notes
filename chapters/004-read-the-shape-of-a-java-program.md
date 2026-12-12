@@ -99,3 +99,6 @@ Save the source as `Profile.java`. The public class and filename match, and both
 
 | [Previous: Install Java and Run Your First Program](003-install-java-and-run-your-first-program.md) | [All chapters](../README.md) | [Next: Follow Statements and Code Blocks](005-follow-statements-and-code-blocks.md) |
 | --- | :---: | ---: |
+## References
+
+- [Your first Java code](https://dev.java/learn/first-steps/)

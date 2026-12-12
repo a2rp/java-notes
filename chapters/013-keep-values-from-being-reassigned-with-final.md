@@ -103,3 +103,6 @@ Expected values are a discount of `8.0` and a final price of `72.0`. Real money 
 
 | [Previous: Choose Valid Variable Names](012-choose-valid-variable-names.md) | [All chapters](../README.md) | [Next: Use Variables in Practical Calculations](014-use-variables-in-practical-calculations.md) |
 | --- | :---: | ---: |
+## References
+
+- [final variables](https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html)

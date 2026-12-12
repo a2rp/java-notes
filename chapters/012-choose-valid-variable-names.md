@@ -108,3 +108,6 @@ The identifiers begin with letters, contain no spaces, and describe their values
 
 | [Previous: Declare Related Variables](011-declare-related-variables.md) | [All chapters](../README.md) | [Next: Keep Values from Being Reassigned with final](013-keep-values-from-being-reassigned-with-final.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java naming variables](https://dev.java/learn/language-basics/variables/)

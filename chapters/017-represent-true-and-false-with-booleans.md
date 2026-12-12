@@ -94,4 +94,6 @@ class LessonAccess {
 
 | [Previous: Store Whole and Decimal Numbers](016-store-whole-and-decimal-numbers.md) | [All chapters](../README.md) | [Next: Store Characters with char](018-store-characters-with-char.md) |
 | --- | :---: | ---: |
+## References
 
+- [Primitive types: boolean](https://dev.java/learn/language/constructs/basics/primitive-types/)

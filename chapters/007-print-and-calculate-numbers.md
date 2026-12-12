@@ -101,3 +101,6 @@ The area is `7200` square centimeters. The variables will be introduced in the n
 
 | [Previous: Display Text and Values](006-display-text-and-values.md) | [All chapters](../README.md) | [Next: Add Useful Comments](008-add-useful-comments.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java language basics](https://dev.java/learn/language-basics/)

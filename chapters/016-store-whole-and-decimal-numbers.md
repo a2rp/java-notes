@@ -82,4 +82,6 @@ class QuizAverage {
 
 | [Previous: Choose the Right Java Data Type](015-choose-java-data-types.md) | [All chapters](../README.md) | [Next: Represent True and False with Booleans](017-represent-true-and-false-with-booleans.md) |
 | --- | :---: | ---: |
+## References
 
+- [Primitive types](https://dev.java/learn/language/constructs/basics/primitive-types/)

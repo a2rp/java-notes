@@ -82,4 +82,6 @@ class StockUpdate {
 
 | [Previous: Infer Local Variable Types with var](021-infer-local-variable-types-with-var.md) | [All chapters](../README.md) | [Next: Use Java Operators in Expressions](023-use-java-operators-in-expressions.md) |
 | --- | :---: | ---: |
+## References
 
+- [Type conversions and promotions](https://docs.oracle.com/javase/specs/jls/se25/html/jls-5.html)

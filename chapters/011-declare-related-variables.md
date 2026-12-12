@@ -109,3 +109,6 @@ Total items: 12
 
 | [Previous: Display Variables Clearly](010-display-variables-clearly.md) | [All chapters](../README.md) | [Next: Choose Valid Variable Names](012-choose-valid-variable-names.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java Language Specification: variables](https://docs.oracle.com/javase/specs/jls/se25/html/jls-4.html)

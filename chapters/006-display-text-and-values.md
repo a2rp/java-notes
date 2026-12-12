@@ -104,3 +104,6 @@ Welcome to the course.
 
 | [Previous: Follow Statements and Code Blocks](005-follow-statements-and-code-blocks.md) | [All chapters](../README.md) | [Next: Print and Calculate Numbers](007-print-and-calculate-numbers.md) |
 | --- | :---: | ---: |
+## References
+
+- [Java output with PrintStream](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/io/PrintStream.html)
