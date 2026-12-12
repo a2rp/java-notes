@@ -87,4 +87,6 @@ class ProgramLogic {
 
 | [Previous: Solve Programming Problems Step by Step](092-solve-programming-problems-step-by-step.md) | [All chapters](../README.md) | [Next: Work with Files Safely](096-work-with-files-safely.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java language basics and control flow](https://dev.java/learn/language-basics/)

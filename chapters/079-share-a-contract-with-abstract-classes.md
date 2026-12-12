@@ -93,4 +93,6 @@ class DeliveryDemo {
 
 | [Previous: Group Related Types with Nested Classes](078-group-related-types-with-nested-classes.md) | [All chapters](../README.md) | [Next: Define Capabilities with Interfaces](080-define-capabilities-with-interfaces.md) |
 | --- | :---: | ---: |
+## References
 
+- [Abstract classes](https://dev.java/learn/classes-objects/)

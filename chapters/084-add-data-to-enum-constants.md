@@ -86,4 +86,6 @@ class PlanetDemo {
 
 | [Previous: Use Enums for Fixed Choices](083-use-enums-for-fixed-choices.md) | [All chapters](../README.md) | [Next: Read Console Input with Scanner](085-read-console-input-with-scanner.md) |
 | --- | :---: | ---: |
+## References
 
+- [Enum types and members](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

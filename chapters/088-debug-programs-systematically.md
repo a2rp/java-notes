@@ -89,4 +89,6 @@ class DebugAverage {
 
 | [Previous: Find and Understand Java Errors](087-find-and-understand-java-errors.md) | [All chapters](../README.md) | [Next: Close Resources with try-with-resources](091-close-resources-with-try-with-resources.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java debugging tools](https://dev.java/learn/jvm/tools/)

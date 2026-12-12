@@ -79,4 +79,6 @@ class ProblemPlan {
 
 | [Previous: Close Resources with try-with-resources](091-close-resources-with-try-with-resources.md) | [All chapters](../README.md) | [Next: Plan Small Java Projects](095-plan-small-java-projects.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java learning path](https://dev.java/learn/)

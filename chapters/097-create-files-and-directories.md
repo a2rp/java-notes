@@ -83,4 +83,6 @@ class CreateReportFile {
 
 | [Previous: Work with Files Safely](096-work-with-files-safely.md) | [All chapters](../README.md) | [Next: Delete Files Safely](100-delete-files-safely.md) |
 | --- | :---: | ---: |
+## References
 
+- [Files API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Files.html)

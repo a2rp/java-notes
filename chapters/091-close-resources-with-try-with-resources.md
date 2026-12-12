@@ -87,4 +87,6 @@ class ReadWithAutomaticClose {
 
 | [Previous: Handle Different Exceptions](090-handle-different-exceptions.md) | [All chapters](../README.md) | [Next: Test Programs with Cases](094-test-programs-with-cases.md) |
 | --- | :---: | ---: |
+## References
 
+- [Try-with-resources statement](https://docs.oracle.com/javase/specs/jls/se25/html/jls-14.html)

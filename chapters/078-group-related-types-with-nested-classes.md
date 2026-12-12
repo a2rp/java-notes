@@ -84,4 +84,6 @@ class ComputerDemo {
 
 | [Previous: Access Parent Behavior with super](077-access-parent-behavior-with-super.md) | [All chapters](../README.md) | [Next: Share a Contract with Abstract Classes](079-share-a-contract-with-abstract-classes.md) |
 | --- | :---: | ---: |
+## References
 
+- [Nested classes](https://dev.java/learn/classes-objects/nested-classes/)

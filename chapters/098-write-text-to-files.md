@@ -89,4 +89,6 @@ class WriteNotes {
 
 | [Previous: Create Files and Directories](097-create-files-and-directories.md) | [All chapters](../README.md) | [Next: Understand Java I/O Streams](101-understand-java-io-streams.md) |
 | --- | :---: | ---: |
+## References
 
+- [Files.writeString()](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Files.html)

@@ -97,4 +97,6 @@ class ChargeDemo {
 
 | [Previous: Share a Contract with Abstract Classes](079-share-a-contract-with-abstract-classes.md) | [All chapters](../README.md) | [Next: Create One-Off Behavior with Anonymous Classes](081-create-one-off-behavior-with-anonymous-classes.md) |
 | --- | :---: | ---: |
+## References
 
+- [Interfaces](https://dev.java/learn/interfaces/)

@@ -98,4 +98,6 @@ class MultipleHandlers {
 
 | [Previous: Handle Exceptions with try-catch](089-handle-errors-with-try-catch.md) | [All chapters](../README.md) | [Next: Design Clear Program Logic](093-design-clear-program-logic.md) |
 | --- | :---: | ---: |
+## References
 
+- [Exceptions tutorial](https://dev.java/learn/exceptions/)

@@ -73,4 +73,6 @@ classDiagram
 
 | [Previous: Create One-Off Behavior with Anonymous Classes](081-create-one-off-behavior-with-anonymous-classes.md) | [All chapters](../README.md) | [Next: Use Enums for Fixed Choices](083-use-enums-for-fixed-choices.md) |
 | --- | :---: | ---: |
+## References
 
+- [Classes and objects](https://dev.java/learn/classes-objects/)

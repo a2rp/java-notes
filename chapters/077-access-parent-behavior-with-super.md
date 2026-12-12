@@ -97,4 +97,6 @@ class MemberDemo {
 
 | [Previous: Customize Behavior with Polymorphism](076-customize-behavior-with-polymorphism.md) | [All chapters](../README.md) | [Next: Group Related Types with Nested Classes](078-group-related-types-with-nested-classes.md) |
 | --- | :---: | ---: |
+## References
 
+- [super keyword](https://docs.oracle.com/javase/specs/jls/se25/html/jls-15.html)

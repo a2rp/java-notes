@@ -92,4 +92,6 @@ class LearnerPrompt {
 
 | [Previous: Add Data to Enum Constants](084-add-data-to-enum-constants.md) | [All chapters](../README.md) | [Next: Work with Java Dates and Times](086-work-with-java-dates-and-times.md) |
 | --- | :---: | ---: |
+## References
 
+- [Scanner API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Scanner.html)

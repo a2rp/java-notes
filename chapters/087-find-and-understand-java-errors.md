@@ -92,4 +92,6 @@ class ErrorCategories {
 
 | [Previous: Work with Java Dates and Times](086-work-with-java-dates-and-times.md) | [All chapters](../README.md) | [Next: Handle Different Exceptions](090-handle-different-exceptions.md) |
 | --- | :---: | ---: |
+## References
 
+- [Exceptions](https://dev.java/learn/exceptions/)

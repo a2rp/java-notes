@@ -84,4 +84,6 @@ class InspectPath {
 
 | [Previous: Plan Small Java Projects](095-plan-small-java-projects.md) | [All chapters](../README.md) | [Next: Read Text from Files](099-read-text-from-files.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java File I/O](https://dev.java/learn/java-io/file-system/)

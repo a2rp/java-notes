@@ -79,4 +79,6 @@ class WordSort {
 
 | [Previous: Define Capabilities with Interfaces](080-define-capabilities-with-interfaces.md) | [All chapters](../README.md) | [Next: Visualize Classes and Object Relationships](082-visualize-classes-and-object-relationships.md) |
 | --- | :---: | ---: |
+## References
 
+- [Anonymous classes](https://dev.java/learn/classes-objects/)

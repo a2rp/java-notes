@@ -72,4 +72,6 @@ class TemperatureProject {
 
 | [Previous: Test Programs with Cases](094-test-programs-with-cases.md) | [All chapters](../README.md) | [Next: Write Text to Files](098-write-text-to-files.md) |
 | --- | :---: | ---: |
+## References
 
+- [Getting started with Java projects](https://dev.java/learn/)

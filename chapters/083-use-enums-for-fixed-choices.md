@@ -87,4 +87,6 @@ class DeliveryStatusDemo {
 
 | [Previous: Visualize Classes and Object Relationships](082-visualize-classes-and-object-relationships.md) | [All chapters](../README.md) | [Next: Add Data to Enum Constants](084-add-data-to-enum-constants.md) |
 | --- | :---: | ---: |
+## References
 
+- [Enum types](https://docs.oracle.com/javase/specs/jls/se25/html/jls-8.html)

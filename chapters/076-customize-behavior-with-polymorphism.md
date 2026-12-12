@@ -92,4 +92,6 @@ class ShapeAreas {
 
 | [Previous: Share Common Behavior with Inheritance](075-share-common-behavior-with-inheritance.md) | [All chapters](../README.md) | [Next: Access Parent Behavior with super](077-access-parent-behavior-with-super.md) |
 | --- | :---: | ---: |
+## References
 
+- [Polymorphism](https://dev.java/learn/inheritance/)

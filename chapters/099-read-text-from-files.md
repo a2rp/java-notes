@@ -92,4 +92,6 @@ class ReadLines {
 
 | [Previous: Write Text to Files](098-write-text-to-files.md) | [All chapters](../README.md) | [Next: Read Bytes with FileInputStream](102-read-bytes-with-fileinputstream.md) |
 | --- | :---: | ---: |
+## References
 
+- [Files.readString()](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Files.html)

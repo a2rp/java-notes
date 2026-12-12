@@ -82,4 +82,6 @@ class DeleteKnownFile {
 
 | [Previous: Read Text from Files](099-read-text-from-files.md) | [All chapters](../README.md) | [Next: Write Bytes with FileOutputStream](103-write-bytes-with-fileoutputstream.md) |
 | --- | :---: | ---: |
+## References
 
+- [Files.delete()](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Files.html)

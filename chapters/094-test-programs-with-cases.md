@@ -88,4 +88,6 @@ class CaseTests {
 
 | [Previous: Design Clear Program Logic](093-design-clear-program-logic.md) | [All chapters](../README.md) | [Next: Create Files and Directories](097-create-files-and-directories.md) |
 | --- | :---: | ---: |
+## References
 
+- [JUnit 5 user guide](https://junit.org/junit5/docs/current/user-guide/)
