@@ -95,4 +95,6 @@ class ScoreSummary {
 
 | [Previous: Sort Objects with Advanced Comparators](129-sort-objects-with-advanced-comparators.md) | [All chapters](../README.md) | [Next: Learn from Complete Java Examples](131-learn-from-complete-java-examples.md) |
 | --- | :---: | ---: |
+## References
 
+- [Dev.java learning tutorials](https://dev.java/learn/)

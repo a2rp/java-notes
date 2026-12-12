@@ -75,4 +75,6 @@ class DateFormatting {
 
 | [Previous: Manage Concurrent Tasks Safely](141-manage-concurrent-tasks-safely.md) | [All chapters](../README.md) | [Next: Connect Java to Databases with JDBC](143-connect-java-to-databases-with-jdbc.md) |
 | --- | :---: | ---: |
+## References
 
+- [DateTimeFormatter API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/time/format/DateTimeFormatter.html)

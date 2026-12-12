@@ -79,4 +79,6 @@ class LambdaFilter {
 
 | [Previous: Run Work with Java Threads](126-run-work-with-java-threads.md) | [All chapters](../README.md) | [Next: Handle Optional Values Clearly](128-handle-optional-values-clearly.md) |
 | --- | :---: | ---: |
+## References
 
+- [Lambda expressions](https://dev.java/learn/lambdas/)

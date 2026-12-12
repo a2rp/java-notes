@@ -106,4 +106,6 @@ class AdvancedProductSort {
 
 | [Previous: Handle Optional Values Clearly](128-handle-optional-values-clearly.md) | [All chapters](../README.md) | [Next: Solve Common Java How-to Tasks](130-solve-common-java-how-to-tasks.md) |
 | --- | :---: | ---: |
+## References
 
+- [Comparator API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Comparator.html)

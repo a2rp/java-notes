@@ -89,4 +89,6 @@ class ThreadCounter {
 
 | [Previous: Match Text with Java Regular Expressions](125-match-text-with-java-regex.md) | [All chapters](../README.md) | [Next: Write Short Behaviors with Lambdas](127-write-short-behaviors-with-lambdas.md) |
 | --- | :---: | ---: |
+## References
 
+- [Thread API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Thread.html)

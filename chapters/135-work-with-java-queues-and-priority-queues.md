@@ -80,4 +80,6 @@ class QueueExamples {
 
 | [Previous: Implement equals, hashCode, and toString](134-implement-equals-hashcode-and-tostring.md) | [All chapters](../README.md) | [Next: Understand Big O and Basic Search](136-understand-big-o-and-basic-search.md) |
 | --- | :---: | ---: |
+## References
 
+- [Queue and PriorityQueue APIs](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Queue.html)

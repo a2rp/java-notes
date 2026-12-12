@@ -89,4 +89,6 @@ class JavaQuickReference {
 
 | [Previous: Learn from Complete Java Examples](131-learn-from-complete-java-examples.md) | [All chapters](../README.md) |
 | --- | :---: |
+## References
 
+- [Java Language Specification](https://docs.oracle.com/javase/specs/jls/se25/html/)

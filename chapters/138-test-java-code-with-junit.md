@@ -91,4 +91,6 @@ class CalculatorTest {
 
 | [Previous: Process Collections with Java Streams](137-process-collections-with-java-streams.md) | [All chapters](../README.md) | [Next: Build Java Projects with Maven](139-build-java-projects-with-maven.md) |
 | --- | :---: | ---: |
+## References
 
+- [JUnit 5 user guide](https://junit.org/junit5/docs/current/user-guide/)

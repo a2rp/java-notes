@@ -81,4 +81,6 @@ class ExecutorTasks {
 
 | [Previous: Use Modern Java Language Features](140-use-modern-java-language-features.md) | [All chapters](../README.md) | [Next: Format and Parse Java Dates and Times](142-format-and-parse-java-dates-and-times.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java concurrency tutorial](https://dev.java/learn/concurrency/)

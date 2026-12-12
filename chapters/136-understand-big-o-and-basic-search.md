@@ -89,3 +89,6 @@ class SearchMethods {
 
 | [Previous: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) | [All chapters](../README.md) | [Next: Process Collections with Java Streams](137-process-collections-with-java-streams.md) |
 | --- | :---: | ---: |
+## References
+
+- [Algorithms and data structures in Java](https://dev.java/learn/api/collections-framework/)

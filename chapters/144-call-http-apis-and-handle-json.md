@@ -108,3 +108,6 @@ class BuildApiRequest {
 
 | [Previous: Connect Java to Databases with JDBC](143-connect-java-to-databases-with-jdbc.md) | [All chapters](../README.md) | [Next: Log and Document Java Programs](145-log-and-document-java-programs.md) |
 | --- | :---: | ---: |
+## References
+
+- [HttpClient API](https://docs.oracle.com/en/java/javase/25/docs/api/java.net.http/java/net/http/HttpClient.html)

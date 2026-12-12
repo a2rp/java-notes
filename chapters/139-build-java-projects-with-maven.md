@@ -78,4 +78,6 @@ public class Main {
 
 | [Previous: Test Java Code with JUnit](138-test-java-code-with-junit.md) | [All chapters](../README.md) | [Next: Use Modern Java Language Features](140-use-modern-java-language-features.md) |
 | --- | :---: | ---: |
+## References
 
+- [Maven getting started guide](https://maven.apache.org/guides/getting-started/)

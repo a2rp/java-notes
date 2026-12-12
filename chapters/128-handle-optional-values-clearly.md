@@ -81,4 +81,6 @@ class OptionalLookup {
 
 | [Previous: Write Short Behaviors with Lambdas](127-write-short-behaviors-with-lambdas.md) | [All chapters](../README.md) | [Next: Sort Objects with Advanced Comparators](129-sort-objects-with-advanced-comparators.md) |
 | --- | :---: | ---: |
+## References
 
+- [Optional API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Optional.html)

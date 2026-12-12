@@ -103,4 +103,6 @@ class BookShelfExample {
 
 | [Previous: Solve Common Java How-to Tasks](130-solve-common-java-how-to-tasks.md) | [All chapters](../README.md) | [Next: Keep a Java Language Quick Reference](132-keep-a-java-language-quick-reference.md) |
 | --- | :---: | ---: |
+## References
 
+- [Dev.java tutorials](https://dev.java/learn/)

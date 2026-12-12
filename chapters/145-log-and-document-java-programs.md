@@ -103,3 +103,6 @@ class DocumentAndLog {
 
 | [Previous: Call HTTP APIs and Handle JSON](144-call-http-apis-and-handle-json.md) | [All chapters](../README.md) | [Next: Organize Java Code with Modules](146-organize-java-code-with-modules.md) |
 | --- | :---: | ---: |
+## References
+
+- [System.Logger API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/System.Logger.html)

@@ -87,4 +87,6 @@ class ModernJavaDemo {
 
 | [Previous: Build Java Projects with Maven](139-build-java-projects-with-maven.md) | [All chapters](../README.md) | [Next: Manage Concurrent Tasks Safely](141-manage-concurrent-tasks-safely.md) |
 | --- | :---: | ---: |
+## References
 
+- [Java release documentation](https://dev.java/learn/)

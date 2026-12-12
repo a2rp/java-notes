@@ -89,4 +89,6 @@ class StreamScores {
 
 | [Previous: Understand Big O and Basic Search](136-understand-big-o-and-basic-search.md) | [All chapters](../README.md) | [Next: Test Java Code with JUnit](138-test-java-code-with-junit.md) |
 | --- | :---: | ---: |
+## References
 
+- [Stream API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/stream/package-summary.html)

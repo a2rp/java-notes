@@ -88,4 +88,6 @@ class MemberRepository {
 
 | [Previous: Format and Parse Java Dates and Times](142-format-and-parse-java-dates-and-times.md) | [All chapters](../README.md) | [Next: Call HTTP APIs and Handle JSON](144-call-http-apis-and-handle-json.md) |
 | --- | :---: | ---: |
+## References
 
+- [JDBC basics](https://docs.oracle.com/javase/tutorial/jdbc/basics/)

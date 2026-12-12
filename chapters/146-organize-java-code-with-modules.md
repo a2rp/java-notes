@@ -91,3 +91,6 @@ class FindSqlModule {
 
 | [Previous: Log and Document Java Programs](145-log-and-document-java-programs.md) | [All chapters](../README.md) |
 | --- | :---: |
+## References
+
+- [Java modules](https://dev.java/learn/modules/)

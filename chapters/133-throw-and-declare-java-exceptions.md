@@ -92,4 +92,6 @@ class ScoreValidator {
 
 | [Previous: Keep a Java Language Quick Reference](132-keep-a-java-language-quick-reference.md) | [All chapters](../README.md) | [Next: Implement equals, hashCode, and toString](134-implement-equals-hashcode-and-tostring.md) |
 | --- | :---: | ---: |
+## References
 
+- [Exceptions](https://dev.java/learn/exceptions/)

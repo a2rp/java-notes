@@ -105,4 +105,6 @@ class ObjectMethodsDemo {
 
 | [Previous: Throw and Declare Java Exceptions](133-throw-and-declare-java-exceptions.md) | [All chapters](../README.md) | [Next: Work with Java Queues and Priority Queues](135-work-with-java-queues-and-priority-queues.md) |
 | --- | :---: | ---: |
+## References
 
+- [Object API](https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html)
